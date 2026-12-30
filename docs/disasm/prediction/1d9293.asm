@@ -1,0 +1,10 @@
+; 1d9293-1d92bc size 41
+1d9293  mov     qword ptr [rsp + 0x110], rsi
+1d929b  add     rcx, r8
+1d929e  call    0x180011200 ; -> 0x11200
+1d92a3  lea     ecx, [rbx - 1]
+1d92a6  mov     esi, eax
+1d92a8  cmp     eax, ecx
+1d92aa  jne     0x1801d95ad
+1d92b0  cmp     eax, dword ptr [rip + 0x8151e6] ; rva 0x9ee49c
+1d92b6  je      0x1801d95ad

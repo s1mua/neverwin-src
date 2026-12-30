@@ -1,0 +1,10 @@
+; rva start 0x454194 end 0x4541e2 size 78
+180454194  movaps  xmm8, xmmword ptr [rsp + 0x1d0]
+18045419d  movaps  xmm12, xmmword ptr [rsp + 0x190]
+1804541a6  movaps  xmm13, xmmword ptr [rsp + 0x180]
+1804541af  movaps  xmm6, xmmword ptr [rsp + 0x1f0]
+1804541b7  movaps  xmm7, xmmword ptr [rsp + 0x1e0]
+1804541bf  movaps  xmm9, xmmword ptr [rsp + 0x1c0]
+1804541c8  mov     rdi, qword ptr [rsp + 0x240]
+1804541d0  movaps  xmm10, xmmword ptr [rsp + 0x1b0]
+1804541d9  movaps  xmm11, xmmword ptr [rsp + 0x1a0]

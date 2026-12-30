@@ -1,0 +1,938 @@
+[
+ {
+  "slot": 0,
+  "cls": "CBasePlayerController",
+  "field": "m_nTickBase",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_fFlags",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_vecAbsVelocity",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_vecVelocity",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_vecBaseVelocity",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_flFriction",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_flGravityScale",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_hGroundEntity",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_flSimulationTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_nSimulationTick",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseEntity",
+  "field": "m_flWaterLevel",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_BaseModelEntity",
+  "field": "m_vecViewOffset",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_flVelocityModifier",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_iShotsFired",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_bIsWalking",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_angEyeAngles",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_flLastFiredWeaponTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_ignoreLadderJumpTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_grenadeParameterStashTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_bGrenadeParametersStashed",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_angStashedShootAngles",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_vecStashedGrenadeThrowPawnCenter",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_vecStashedVelocity",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 1,
+  "cls": "C_CSPlayerPawn",
+  "field": "m_vecStashedGrenadeThrowPosition",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 2,
+  "cls": "CGameSceneNode",
+  "field": "m_vecAbsOrigin",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 2,
+  "cls": "CGameSceneNode",
+  "field": "m_vecOrigin",
+  "delta1": 0,
+  "cls2": "m_angRotation",
+  "delta2": 0
+ },
+ {
+  "slot": 6,
+  "cls": "CCSPlayer_AimPunchServices",
+  "field": "m_predictableBaseTick",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 6,
+  "cls": "CCSPlayer_AimPunchServices",
+  "field": "m_predictableBaseTickInterpAmount",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 6,
+  "cls": "CCSPlayer_AimPunchServices",
+  "field": "m_predictableBaseAngle",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 6,
+  "cls": "CCSPlayer_AimPunchServices",
+  "field": "m_predictableBaseAngleVel",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 6,
+  "cls": "CCSPlayer_AimPunchServices",
+  "field": "m_unpredictableBaseTick",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 6,
+  "cls": "CCSPlayer_AimPunchServices",
+  "field": "m_unpredictableBaseAngle",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 4,
+  "cls": "CCSPlayer_WeaponServices",
+  "field": "m_flNextAttack",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 4,
+  "cls": "CCSPlayer_WeaponServices",
+  "field": "m_nOldTotalShootPositionHistoryCount",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 4,
+  "cls": "CCSPlayer_WeaponServices",
+  "field": "m_nOldTotalInputHistoryCount",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBase",
+  "field": "m_flNextClientFireBulletTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBase",
+  "field": "m_flNextClientFireBulletTime_Repredict",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBase",
+  "field": "m_weaponMode",
+  "delta1": 0,
+  "cls2": "m_flRecoilIndex",
+  "delta2": 4
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBase",
+  "field": "m_nPostponeFireReadyTicks",
+  "delta1": 0,
+  "cls2": "m_bIsHauledBack",
+  "delta2": 1
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBase",
+  "field": "m_fLastShotTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBase",
+  "field": "m_flNextAttackRenderTimeOffset",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBase",
+  "field": "m_flWatTickOffset",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BasePlayerWeapon",
+  "field": "m_nNextPrimaryAttackTick",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BasePlayerWeapon",
+  "field": "m_flNextPrimaryAttackTickRatio",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BasePlayerWeapon",
+  "field": "m_nNextSecondaryAttackTick",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BasePlayerWeapon",
+  "field": "m_flNextSecondaryAttackTickRatio",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BasePlayerWeapon",
+  "field": "m_iClip1",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BasePlayerWeapon",
+  "field": "m_iClip2",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BasePlayerWeapon",
+  "field": "m_pReserveAmmo",
+  "delta1": 8,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBaseGun",
+  "field": "m_zoomLevel",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_CSWeaponBaseGun",
+  "field": "m_iBurstShotsRemaining",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_bRedraw",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_bIsHeldByPlayer",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_bPinPulled",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_bJumpThrow",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_bThrowAnimating",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_fThrowTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_flThrowStrength",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_flThrowStrengthApproach",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_fDropTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_fPinPullTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_bJustPulledPin",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_nNextHoldTick",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_flNextHoldFrac",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 5,
+  "cls": "C_BaseCSGrenade",
+  "field": "m_hSwitchToWeaponAfterThrow",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flStamina",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bDucked",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bDucking",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bDesiresDuck",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bDuckOverride",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flDuckAmount",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flDuckSpeed",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flDuckRootOffset",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flDuckViewOffset",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flLastDuckTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flBombPlantViewOffset",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bSpeedCropped",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_nLadderSurfacePropIndex",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_vecLastPositionAtFullCrouchSpeed",
+  "delta1": 8,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_duckUntilOnGround",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bHasWalkMovedSinceLastJump",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bInStuckTest",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_nOldWaterLevel",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flWaterEntryTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_vecForward",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_vecLeft",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_vecUp",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_nGameCodeHasMovedPlayerAfterCommand",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_fStashGrenadeParameterWhen",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flHeightAtJumpStart",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flMaxJumpHeightThisJump",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flMaxJumpHeightLastJump",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flStaminaAtJumpStart",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flVelMulAtJumpStart",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flAccumulatedJumpError",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_vecWalkWishVel",
+  "delta1": 8,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bHasEverProcessedCommand",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flTicksSinceLastSurfingDetected",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bJumpApexPending",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bWasSurfing",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_nLastJumpTick",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flLastJumpFrac",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flLastJumpVelocityZ",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_LegacyJump",
+  "delta1": 24,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_ModernJump",
+  "delta1": 56,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_bUseFrictionStashedSpeed",
+  "delta1": 1,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flUseFrictionStashedSpeedUntilFrac",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CCSPlayer_MovementServices",
+  "field": "m_flFrictionStashedSpeed",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices",
+  "field": "m_nButtons",
+  "delta1": 32,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices",
+  "field": "m_nQueuedButtonDownMask",
+  "delta1": 8,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices",
+  "field": "m_nToggleButtonDownMask",
+  "delta1": 8,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices_Humanoid",
+  "field": "m_flSurfaceFriction",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices_Humanoid",
+  "field": "m_flFallVelocity",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices_Humanoid",
+  "field": "m_groundNormal",
+  "delta1": 12,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices_Humanoid",
+  "field": "m_flStepSoundTime",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices_Humanoid",
+  "field": "m_nStepside",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ },
+ {
+  "slot": 3,
+  "cls": "CPlayer_MovementServices_Humanoid",
+  "field": "m_surfaceProps",
+  "delta1": 4,
+  "cls2": null,
+  "delta2": 0
+ }
+]

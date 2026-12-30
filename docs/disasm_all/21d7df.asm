@@ -1,0 +1,13 @@
+; rva start 0x21d7df end 0x21d824 size 69
+18021d7df  movss   dword ptr [rbx + 0x34], xmm8
+18021d7e5  movss   dword ptr [rbx + 0x38], xmm9
+18021d7eb  mov     eax, dword ptr [rbx + 0x34]
+18021d7ee  movaps  xmm9, xmmword ptr [rsp + 0xc0]
+18021d7f7  movaps  xmm8, xmmword ptr [rsp + 0xd0]
+18021d800  mov     dword ptr [rbx + 0xd4], eax
+18021d806  mov     eax, dword ptr [rbx + 0x38]
+18021d809  mov     dword ptr [rbx + 0xd8], eax
+18021d80f  mov     eax, dword ptr [rbx + 0x3c]
+18021d812  mov     dword ptr [rbx + 0xdc], eax
+18021d818  mov     eax, dword ptr [rbx + 0xc0]
+18021d81e  mov     dword ptr [rbx + 0xcc], eax

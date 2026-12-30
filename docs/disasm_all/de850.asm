@@ -1,0 +1,63 @@
+; rva start 0xde850 end 0xde931 size 225
+1800de850  mov     qword ptr [rsp + 0x10], rbx
+1800de855  push    rdi
+1800de856  sub     rsp, 0x40
+1800de85a  mov     edi, edx
+1800de85c  mov     rbx, rcx
+1800de85f  mov     rdx, qword ptr [rcx]
+1800de862  test    rdx, rdx
+1800de865  je      0x1800de9cf
+1800de86b  mov     eax, dword ptr [rip + 0xbc217f] ; rva 0xca09f0
+1800de871  test    eax, eax
+1800de873  je      0x1800de9cf
+1800de879  lea     rcx, [rdx + rax]
+1800de87d  call    0x180011200
+1800de882  dec     eax
+1800de884  cmp     eax, 0x3e7
+1800de889  ja      0x1800de9cf
+1800de88f  mov     eax, dword ptr [rip + 0xbf2767] ; rva 0xcd0ffc
+1800de895  test    eax, eax
+1800de897  je      0x1800de9cf
+1800de89d  mov     ecx, eax
+1800de89f  add     rcx, qword ptr [rbx]
+1800de8a2  call    0x180011220
+1800de8a7  test    al, al
+1800de8a9  je      0x1800de9cf
+1800de8af  call    0x1800de010
+1800de8b4  mov     rbx, rax
+1800de8b7  test    rax, rax
+1800de8ba  je      0x1800de9cf
+1800de8c0  cmp     edi, 2
+1800de8c3  jne     0x1800de8cd
+1800de8c5  mov     eax, dword ptr [rip + 0xbf2729] ; rva 0xcd0ff4
+1800de8cb  jmp     0x1800de8d8
+1800de8cd  cmp     edi, 3
+1800de8d0  jne     0x1800de8ed
+1800de8d2  mov     eax, dword ptr [rip + 0xbf2720] ; rva 0xcd0ff8
+1800de8d8  test    eax, eax
+1800de8da  je      0x1800de8ed
+1800de8dc  lea     rcx, [rbx + rax]
+1800de8e0  call    0x180011220
+1800de8e5  test    al, al
+1800de8e7  jne     0x1800de9cf
+1800de8ed  mov     eax, dword ptr [rip + 0xbf26f5] ; rva 0xcd0fe8
+1800de8f3  test    eax, eax
+1800de8f5  je      0x1800de904
+1800de8f7  lea     rcx, [rbx + rax]
+1800de8fb  call    0x180011220
+1800de900  test    al, al
+1800de902  jne     0x1800de924
+1800de904  mov     eax, dword ptr [rip + 0xbf26e2] ; rva 0xcd0fec
+1800de90a  test    eax, eax
+1800de90c  je      0x1800de91b
+1800de90e  lea     rcx, [rbx + rax]
+1800de912  call    0x180011220
+1800de917  test    al, al
+1800de919  jne     0x1800de924
+1800de91b  cmp     dword ptr [rip + 0xbf26ce], 0
+1800de922  jne     0x1800de931
+1800de924  mov     al, 1
+1800de926  mov     rbx, qword ptr [rsp + 0x58]
+1800de92b  add     rsp, 0x40
+1800de92f  pop     rdi
+1800de930  ret     

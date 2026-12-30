@@ -1,0 +1,3 @@
+; rva start 0x352242 end 0x352248 size 6
+180352242  call    0x18000fb10
+180352247  int3    

@@ -1,0 +1,1 @@
+ if (!d.wlHidden) { d.wlVisible = p.visible; d.wlHidden = true; $.Msg('[neverwin] hud removals | bottom gradient hidden'); } if (p.visible) p.visible = false;

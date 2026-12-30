@@ -1,0 +1,9 @@
+; 1db6d0-1db6ed size 29
+1db6d0  cmp     rdx, r8
+1db6d3  je      0x1801db794
+1db6d9  push    rbx
+1db6da  sub     rsp, 0x40
+1db6de  mov     r10, r8
+1db6e1  mov     rbx, rcx
+1db6e4  cmp     rcx, rdx
+1db6e7  je      0x1801db78f

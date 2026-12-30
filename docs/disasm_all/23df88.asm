@@ -1,0 +1,9 @@
+; rva start 0x23df88 end 0x23dfc7 size 63
+18023df88  add     dword ptr [rdi + 0xc], 2
+18023df8c  mov     r12, qword ptr [rsp + 0x488]
+18023df94  movaps  xmm13, xmmword ptr [rsp + 0x3c0]
+18023df9d  movaps  xmm7, xmmword ptr [rsp + 0x420]
+18023dfa5  movaps  xmm6, xmmword ptr [rsp + 0x430]
+18023dfad  movaps  xmm8, xmmword ptr [rsp + 0x410]
+18023dfb6  mov     rbx, qword ptr [rsp + 0x478]
+18023dfbe  movaps  xmm9, xmmword ptr [rsp + 0x400]

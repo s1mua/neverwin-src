@@ -1,0 +1,11 @@
+; rva start 0x385543 end 0x38559b size 88
+180385543  movaps  xmm9, xmmword ptr [rsp + 0x550]
+18038554c  movaps  xmm8, xmmword ptr [rsp + 0x560]
+180385555  movaps  xmm7, xmmword ptr [rsp + 0x570]
+18038555d  movaps  xmm11, xmmword ptr [rsp + 0x530]
+180385566  movaps  xmm12, xmmword ptr [rsp + 0x520]
+18038556f  movaps  xmm13, xmmword ptr [rsp + 0x510]
+180385578  movaps  xmm14, xmmword ptr [rsp + 0x500]
+180385581  movaps  xmm15, xmmword ptr [rsp + 0x4f0]
+18038558a  movaps  xmm6, xmmword ptr [rsp + 0x580]
+180385592  movaps  xmm10, xmmword ptr [rsp + 0x540]

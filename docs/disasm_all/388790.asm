@@ -1,0 +1,5 @@
+; rva start 0x388790 end 0x38879c size 12
+180388790  call    0x18000d840
+180388795  int3    
+180388796  call    0x18000fb10
+18038879b  int3    

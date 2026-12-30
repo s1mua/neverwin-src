@@ -1,0 +1,20 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d}
+format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+    shader = "csgo_complex.vfx"
+    F_SPECULAR = 1
+    F_METALNESS_TEXTURE = 1
+    F_PAINT_VERTEX_COLORS = 1
+    F_TRANSLUCENT = 1
+    F_DISABLE_Z_PREPASS = 1
+    F_DISABLE_Z_WRITE = 1
+    g_vColorTint = [1.0, 1.0, 1.0, 0.0]
+    g_flMetalness = 1.0
+    g_flRoughness = 0.05
+    g_flSpecularScale = 5.0
+    g_flAmbientOcclusionDirectSpecular = 1.0
+    g_tColor = resource:"materials/default/default_mask_tga_fde710a5.vtex"
+    g_tNormal = resource:"materials/default/default_normal_tga_7652cb.vtex"
+    g_tTintMask = resource:"materials/default/default_mask_tga_fde710a5.vtex"
+    g_tAmbientOcclusion = resource:"materials/default/default_mask_tga_fde710a5.vtex"
+}

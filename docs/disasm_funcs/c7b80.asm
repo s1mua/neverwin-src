@@ -1,0 +1,75 @@
+; rva start 0xc7b80 end 0xc7d36 size 438 fragments 1 leaf
+1800c7b80  xor     eax, eax
+1800c7b82  xorps   xmm0, xmm0
+1800c7b85  mov     qword ptr [rcx], rax
+1800c7b88  xorps   xmm1, xmm1
+1800c7b8b  mov     dword ptr [rcx + 8], eax
+1800c7b8e  mov     qword ptr [rcx + 0x10], rax
+1800c7b92  mov     byte ptr [rcx + 0x18], al
+1800c7b95  mov     qword ptr [rcx + 0x20], rax
+1800c7b99  mov     dword ptr [rcx + 0x28], eax
+1800c7b9c  mov     qword ptr [rcx + 0x30], rax
+1800c7ba0  mov     byte ptr [rcx + 0x38], al
+1800c7ba3  mov     qword ptr [rcx + 0x40], rax
+1800c7ba7  mov     dword ptr [rcx + 0x48], eax
+1800c7baa  mov     qword ptr [rcx + 0x50], rax
+1800c7bae  mov     byte ptr [rcx + 0x58], al
+1800c7bb1  mov     qword ptr [rcx + 0x60], rax
+1800c7bb5  mov     dword ptr [rcx + 0x68], eax
+1800c7bb8  mov     qword ptr [rcx + 0x70], rax
+1800c7bbc  mov     byte ptr [rcx + 0x78], al
+1800c7bbf  mov     qword ptr [rcx + 0x80], rax
+1800c7bc6  mov     dword ptr [rcx + 0x88], eax
+1800c7bcc  mov     qword ptr [rcx + 0x90], rax
+1800c7bd3  mov     byte ptr [rcx + 0x98], al
+1800c7bd9  mov     qword ptr [rcx + 0xa0], rax
+1800c7be0  mov     dword ptr [rcx + 0xa8], eax
+1800c7be6  mov     qword ptr [rcx + 0xb0], rax
+1800c7bed  mov     byte ptr [rcx + 0xb8], al
+1800c7bf3  movups  xmmword ptr [rcx + 0xc0], xmm0
+1800c7bfa  movups  xmmword ptr [rcx + 0xd0], xmm1
+1800c7c01  movups  xmmword ptr [rcx + 0xe0], xmm0
+1800c7c08  mov     qword ptr [rcx + 0xf0], rax
+1800c7c0f  mov     byte ptr [rcx + 0xf8], al
+1800c7c15  movups  xmmword ptr [rcx + 0x100], xmm0
+1800c7c1c  movups  xmmword ptr [rcx + 0x110], xmm1
+1800c7c23  movups  xmmword ptr [rcx + 0x120], xmm0
+1800c7c2a  mov     qword ptr [rcx + 0x130], rax
+1800c7c31  mov     byte ptr [rcx + 0x138], al
+1800c7c37  movups  xmmword ptr [rcx + 0x140], xmm0
+1800c7c3e  movups  xmmword ptr [rcx + 0x150], xmm1
+1800c7c45  movups  xmmword ptr [rcx + 0x160], xmm0
+1800c7c4c  mov     qword ptr [rcx + 0x170], rax
+1800c7c53  mov     byte ptr [rcx + 0x178], al
+1800c7c59  movups  xmmword ptr [rcx + 0x180], xmm0
+1800c7c60  movups  xmmword ptr [rcx + 0x190], xmm1
+1800c7c67  movups  xmmword ptr [rcx + 0x1a0], xmm0
+1800c7c6e  mov     qword ptr [rcx + 0x1b0], rax
+1800c7c75  mov     byte ptr [rcx + 0x1b8], al
+1800c7c7b  movups  xmmword ptr [rcx + 0x1c0], xmm0
+1800c7c82  movups  xmmword ptr [rcx + 0x1d0], xmm1
+1800c7c89  movups  xmmword ptr [rcx + 0x1e0], xmm0
+1800c7c90  mov     qword ptr [rcx + 0x1f0], rax
+1800c7c97  mov     byte ptr [rcx + 0x1f8], al
+1800c7c9d  mov     byte ptr [rcx + 0x200], al
+1800c7ca3  movups  xmmword ptr [rcx + 0x208], xmm0
+1800c7caa  mov     qword ptr [rcx + 0x218], rax
+1800c7cb1  mov     qword ptr [rcx + 0x220], 0xf
+1800c7cbc  mov     byte ptr [rcx + 0x208], al
+1800c7cc2  movups  xmmword ptr [rcx + 0x228], xmm0
+1800c7cc9  mov     qword ptr [rcx + 0x238], rax
+1800c7cd0  mov     qword ptr [rcx + 0x240], 0xf
+1800c7cdb  mov     byte ptr [rcx + 0x228], al
+1800c7ce1  mov     byte ptr [rcx + 0x248], al
+1800c7ce7  mov     dword ptr [rcx + 0x24c], eax
+1800c7ced  movups  xmmword ptr [rcx + 0x250], xmm0
+1800c7cf4  movups  xmmword ptr [rcx + 0x260], xmm1
+1800c7cfb  movups  xmmword ptr [rcx + 0x270], xmm0
+1800c7d02  movups  xmmword ptr [rcx + 0x280], xmm1
+1800c7d09  movups  xmmword ptr [rcx + 0x290], xmm0
+1800c7d10  mov     word ptr [rcx + 0x2a0], ax
+1800c7d17  mov     dword ptr [rcx + 0x2a4], eax
+1800c7d1d  mov     qword ptr [rcx + 0x2a8], rax
+1800c7d24  mov     dword ptr [rcx + 0x2b0], 0xffffffff
+1800c7d2e  mov     qword ptr [rcx + 0x2b8], rax
+1800c7d35  ret     

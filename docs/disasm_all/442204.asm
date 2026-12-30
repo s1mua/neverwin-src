@@ -1,0 +1,9 @@
+; rva start 0x442204 end 0x44224a size 70
+180442204  movaps  xmm12, xmmword ptr [rsp + 0x110]
+18044220d  movaps  xmm11, xmmword ptr [rsp + 0x120]
+180442216  movaps  xmm10, xmmword ptr [rsp + 0x130]
+18044221f  movaps  xmm14, xmmword ptr [rsp + 0xf0]
+180442228  movaps  xmm8, xmmword ptr [rsp + 0x150]
+180442231  movaps  xmm7, xmmword ptr [rsp + 0x160]
+180442239  movaps  xmm6, xmmword ptr [rsp + 0x170]
+180442241  movaps  xmm15, xmmword ptr [rsp + 0xe0]

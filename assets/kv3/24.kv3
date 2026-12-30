@@ -1,0 +1,29 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} --> {
+
+    shader = "csgo_weapon.vfx"
+    F_ENABLE_ADJUSTMENTS = 1
+    F_ENABLE_SFX_MASK = 1
+    F_GLITTER = 1
+    g_bFogEnabled = 0
+    g_fGlitterIntensity = 0.300000
+    g_fGlitterRainbowBalance = -0.578000
+    g_fGlitterRainbowSpread = 0.601000
+    g_fGlitterScale = 1.400000
+    g_fBrightness = 1.000000
+    g_fContrast = 1.000000
+    g_fSaturation = 1.000000
+    g_fDetailBlendFactor = 1.000000
+    g_fTextureRoughnessBrightness = 1.000000
+    g_fTextureRoughnessContrast = 1.000000
+    g_flMetalnessTransitionBias = 2.000000
+    g_flModelTintAmount = 1.000000
+    g_flUvScale1 = 1.000000
+    g_vMetalnessRemapRange = [0.000000, 1.000000, 0.000000, 0.000000]
+    g_tColor = resource:"materials/dev/primary_white_color_tga_21186c76.vtex"
+    g_tNormal = resource:"materials/default/default_normal_tga_4fc2d3dd.vtex"
+    g_tGlitterNormal = resource:"materials/default/stickers/squares_glitter_normal_tga_25145674.vtex"
+    g_tMetalness = resource:"weapons/keychains/weapon_1/materials/kc_wpn_mac10_tile_ao_png_e5743ffc.vtex"
+    g_tDetail = resource:"materials/default/default_detail_tga_7a7467a1.vtex"
+    g_tAmbientOcclusion = resource:"materials/default/default_ao_tga_559f1ac6.vtex"
+
+}

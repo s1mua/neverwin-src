@@ -1,0 +1,5 @@
+; rva start 0x33750 end 0x3375c size 12
+180033750  call    0x18000d840
+180033755  int3    
+180033756  call    0x18000fb10
+18003375b  int3    

@@ -1,0 +1,14 @@
+{
+  "lifted": 0,
+  "skipped": 48,
+  "counts": {
+    "ok_thunk": 0,
+    "ok_leaf": 0,
+    "ok_thunk_special": 0,
+    "ok_cond": 0,
+    "ok_thunk_indirect": 0,
+    "ok_leaf_trap": 0
+  },
+  "note": "all 10122 auto functions promoted to explicit instruction batches 33-42 and 47",
+  "complete_logic_note": "semantic batches 31-56 plus 34 core entries cover 20,195 / 20,195 real functions (100%); 20,196 boundary entries include one zero-fill artifact 0x11caa00 excluded; instruction batches cover all 20,195 real functions after batch 57"
+}

@@ -1,0 +1,9 @@
+; rva start 0x42360c end 0x423632 size 38
+18042360c  mov     qword ptr [rax + 0x10], rdi
+180423610  mov     qword ptr [rax + 0x18], r12
+180423614  mov     qword ptr [rax + 0x20], r13
+180423618  mov     qword ptr [rax - 0x28], r15
+18042361c  mov     byte ptr [rcx + 0x83], 0
+180423623  movss   xmm1, dword ptr [rcx + 0x40]
+180423628  subss   xmm1, dword ptr [rcx + 0x38]
+18042362d  movaps  xmmword ptr [rax - 0x58], xmm8

@@ -1,0 +1,1 @@
+(function(){var r=$.GetContextPanel();while(r&&r.GetParent&&r.GetParent())r=r.GetParent();var k=r?r.Data():null;if(!k||!k.wlSay)return;

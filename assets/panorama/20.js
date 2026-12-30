@@ -1,0 +1,1 @@
+(function () { try { var root = $.GetContextPanel(); while (root && root.GetParent && root.GetParent()) root = root.GetParent(); if (root) { root.Data().wlAutoAccept = false; root.Data().wlCancelMatch = false; } } catch (e) {} })();

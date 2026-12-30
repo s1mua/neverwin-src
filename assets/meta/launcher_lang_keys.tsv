@@ -1,0 +1,1442 @@
+b'name'	CN
+b'full_name'	1star
+b'loc_name'	CN
+b'base_lang'	en
+b'time_justnow'	刚刚
+b'time_minutesago'	分钟前
+b'time_hoursago'	小时前
+b'time_today'	今天
+b'time_yesterday'	昨天
+b'time_lastweek'	上周
+b'time_lastmonth'	上个月
+b'time_longtimeago'	很久以前
+b'enabled'	启用
+b'time_minutesago_short'	分钟前
+b'time_hoursago_short'	小时前
+b'time_daysago_short'	天前
+b'time_weeksago_short'	周前
+b'time_longtimeago_short'	很久以前
+b'color'	颜色
+b'color_default'	默认
+b'color_static'	静态
+b'color_gradient'	渐变
+b'color_universal'	通用
+b'color_custom'	自定义
+b'value_auto'	自动
+b'value_off'	关闭
+b'value_on'	开启
+b'unavailable'	不可用
+b'next'	下一个
+b'previous'	上一个
+b'window_tooltip'	按 M2 编辑设置
+b'window_about'	关于
+b'window_about_username'	用户名
+b'window_about_branch'	分支
+b'window_about_updated'	已更新
+b'window_about_license'	到期时间
+b'window_about_reportissue'	反馈问题
+b'window_about_legal'	法律信息
+b'window_chat'	聊天
+b'window_chat_message'	消息
+b'window_chat_sendmessage'	发送
+b'window_chat_sendfriendcode'	发送好友代码(ゝ∀･)
+b'window_chat_friendscodecopied'	好友代码已复制到剪贴板(=^･ω･^=)
+b'window_watermark'	水印
+b'window_watermark_density'	密度
+b'window_watermark_density_compact'	紧凑
+b'window_watermark_density_default'	默认
+b'window_watermark_density_spacious'	宽松
+b'window_watermark_position'	位置
+b'window_watermark_position_topleft'	左上
+b'window_watermark_position_topcenter'	顶部
+b'window_watermark_position_topright'	右上
+b'window_watermark_position_bottomright'	右下
+b'window_watermark_position_bottomcenter'	底部
+b'window_watermark_position_bottomleft'	左下
+b'window_watermark_displayavatar'	头像
+b'window_watermark_fpsstatistics'	FPS
+b'window_watermark_fpsstatistics_framerate'	帧率
+b'window_watermark_fpsstatistics_onepctlow'	1% low帧
+b'window_watermark_fpsstatistics_both'	我全都要
+b'window_watermark_showfpsinstability'	显示 FPS 波动
+b'window_watermark_ramdetails'	内存详情
+b'window_watermark_ramdetails_percentage'	百分比
+b'window_watermark_ramdetails_fraction'	分数
+b'window_watermark_ramdetails_both'	我全都要
+b'window_watermark_showmaxcpuload'	CPU 负载
+b'window_watermark_showmaxcpufrequency'	CPU 频率
+b'window_watermark_items'	项目
+b'window_watermark_additionalcolors'	额外颜色
+b'window_watermark_items_logo'	NL图标
+b'window_watermark_items_username'	用户名
+b'window_watermark_items_preset'	配置
+b'window_watermark_items_framerate'	帧率
+b'window_watermark_items_cpufrequency'	CPU 频率
+b'window_watermark_items_cpuload'	CPU 负载
+b'window_watermark_items_cpucores'	CPU 核心
+b'window_watermark_items_cpucores_colors'	CPU 核心颜色
+b'window_watermark_items_gpuload'	GPU 负载
+b'window_watermark_items_memoryload'	内存占用
+b'window_watermark_items_time'	时间
+b'window_hotkeylist'	热键
+b'window_hotkeylist_settings_style'	样式
+b'window_hotkeylist_settings_style_default'	默认
+b'window_hotkeylist_settings_style_inverted'	反色
+b'window_hotkeylist_settings_rightaligned'	右对齐
+b'window_hotkeylist_settings_dynamicheader'	动态标题
+b'window_allhotkeys'	所有热键
+b'window_allhotkeys_feature'	功能
+b'window_allhotkeys_key'	按键
+b'window_allhotkeys_mode'	模式
+b'window_allhotkeys_visibility'	可见性
+b'window_allhotkeys_newvalue'	新值
+b'notify_incompatibleconfig'	此配置与当前 Neverlose 版本不兼容
+b'notify_copiedonetimelink'	一次性链接已复制到剪贴板
+b'notify_copiedmarketlink'	市场链接已复制到剪贴板
+b'notify_lost_connection'	与 Neverlose 服务器连接丢失(((ﾟдﾟ)))
+b'notify_initialization'	正在初始化(^y^)
+b'notify_initialization_completed'	初始化完成ξ( ✿＞◡❛)
+b'notify_presets'	配置
+b'notify_extensions'	扩展
+b'menu_user_license'	至
+b'menu_user_license_lifetime'	永久
+b'menu_user_license_renew'	续费
+b'menu_user_language'	语言
+b'menu_user_language_edit'	编辑
+b'menu_user_language_delete'	删除
+b'menu_user_language_delete_prompt_title'	删除语言
+b'menu_user_language_delete_prompt'	确定要移除 {language} 语言吗？
+b'menu_user_language_communitylocalization'	此本地化由社区维护，已完成 %s%.0f%%%s
+b'menu_user_language_new'	创建自定义
+b'menu_user_language_new_title'	创建自定义语言
+b'menu_user_language_new_name'	名称
+b'menu_user_language_new_name_cantbeempty'	名称不能为空。
+b'menu_user_language_new_shortname'	简称
+b'menu_user_language_new_shortname_cantbemepty'	简称不能为空。
+b'menu_user_language_new_shortname_exists'	已存在相同简称的语言。
+b'menu_user_language_new_localizedname'	本地化名称
+b'menu_user_language_new_localizedname_cantbeempty'	本地化名称不能为空。
+b'menu_user_language_new_baselanguage'	基础语言
+b'menu_user_language_new_create'	创建
+b'menu_user_language_new_cancel'	取消
+b'menu_user_menuscale'	菜单缩放
+b'menu_user_menuscale_auto'	自动
+b'menu_user_menuscale_75'	75%
+b'menu_user_menuscale_100'	100%
+b'menu_user_menuscale_125'	125%
+b'menu_user_menuscale_150'	150%
+b'menu_user_menuscale_175'	175%
+b'menu_user_menuscale_200'	200%
+b'menu_user_espscale'	ESP 缩放
+b'menu_user_windowsscale'	窗口缩放
+b'menu_user_units'	单位
+b'menu_user_units_auto'	自动
+b'menu_user_units_metric'	公制
+b'menu_user_units_imperial'	英制
+b'menu_user_style'	主题样式
+b'menu_user_safemode'	安全模式
+b'menu_user_safemode_disabled'	禁用
+b'menu_user_safemode_automatic'	自动
+b'menu_user_safemode_forcedon'	强制开启
+b'menu_user_safemode_tooltip'	在 Valve 服务器上禁用不安全功能。\n重启游戏后此功能会重新启用。\n\n警告：为避免封禁，我们强烈不建议关闭此功能。
+b'menu_user_synchronization'	同步
+b'menu_user_synchronization_tooltip'	此功能可在比赛中识别其他 Neverlose 用户，并使用互相可见的皮肤修改器。\n\n启用后，其他 Neverlose 用户也能看到你的皮肤和客户端。
+b'menu_user_developermode'	开发者模式
+b'menu_buttons_copy'	复制
+b'menu_buttons_paste'	粘贴
+b'menu_buttons_paste_hotkeys'	粘贴热键
+b'menu_buttons_reset'	重置
+b'menu_buttons_delete'	删除
+b'menu_buttons_savecolor'	保存颜色
+b'menu_buttons_copyscriptpath'	复制路径
+b'menu_presets'	配置
+b'menu_presets_create'	创建
+b'menu_presets_automaticsave'	自动保存
+b'menu_presets_recentlydeleted'	最近删除
+b'menu_presets_recentlydeleted_tooltip'	这里可以查看最近删除的项目。7 天后，这些配置会被永久删除。
+b'menu_presets_recentlydeleted_removepermanently'	永久删除
+b'menu_presets_recentlydeleted_restore'	恢复
+b'menu_presets_unnamed'	未命名
+b'menu_presets_author'	作者
+b'menu_presets_modified'	已修改
+b'menu_presets_deleted'	已删除
+b'menu_presets_save'	保存
+b'menu_presets_load'	加载
+b'menu_presets_reload'	重新加载
+b'menu_presets_duplicate'	复制副本
+b'menu_presets_delete'	删除
+b'menu_presets_share'	分享
+b'menu_presets_shareonetime'	一次性分享
+b'menu_presets_sort_newest'	最新
+b'menu_presets_sort_recently_modified'	最近修改
+b'menu_presets_sort_recently_alphabetical'	按字母排序
+b'menu_extensions'	扩展
+b'menu_extensions_getstarted'	开始使用
+b'menu_extensions_noextensions'	你目前没有任何扩展。
+b'menu_extensions_browse_market'	浏览市场
+b'menu_extensions_documentation'	API 文档
+b'menu_extensions_developer'	开发者
+b'menu_extensions_market'	市场
+b'menu_extensions_open_market'	扩展市场
+b'menu_extensions_api'	开发者 API 文档
+b'menu_extensions_prebuilt'	默认扩展
+b'menu_extensions_open_folder'	打开文件夹
+b'menu_extensions_open_vscode'	用 Code 打开
+b'menu_extensions_open_vscode_insiders'	用 Code - Insiders 打开
+b'menu_extensions_upload_market'	上传到市场
+b'menu_extensions_publisher_confirm'	此操作会向该市场项目上传新的构建。\n上传后，你可以在市场中使用“更新”按钮发布它。
+b'menu_extensions_publisher_overwrite'	你已经有一个来自 {time} 的待发布构建“{build}”。此操作会覆盖它。
+b'menu_extensions_publisher_cancel'	取消
+b'menu_extensions_publisher_upload'	上传
+b'menu_extensions_publisher_upload_overwrite'	上传并覆盖
+b'menu_extensions_publisher_uploading'	正在上传
+b'menu_keybinds_delete'	删除
+b'menu_keybinds_allhotkeys'	所有热键
+b'menu_keybinds_newhotkey'	新建热键
+b'menu_keybinds_unbound'	未绑定
+b'menu_keybinds_key'	按键
+b'menu_keybinds_value'	状态
+b'menu_keybinds_mode'	模式
+b'menu_keybinds_mode_hold'	按住
+b'menu_keybinds_mode_toggle'	切换
+b'menu_keybinds_visibility_shown'	可见
+b'menu_keybinds_visibility_hidden'	隐藏
+b'menu_keybinds_displayhotkey'	显示在热键列表
+b'menu_keybinds_overriden'	此选项被覆盖为
+b'menu_keybinds_overriden_color'	此选项的颜色被覆盖为
+b'menu_search'	搜索
+b'menu_search_alltabs'	所有标签页
+b'menu_search_close'	关闭搜索
+b'menu_search_in'	在
+b'menu_search_tooltip'	搜索范围
+b'menu_select'	选择
+b'menu_windows'	窗口
+b'menu_windows_lineopacity'	线条不透明度
+b'menu_windows_backgroundopacity'	背景不透明度
+b'menu_windows_eventlogs'	事件日志
+b'menu_windows_eventlogs_hideicons'	隐藏图标
+b'menu_windows_eventlogs_reducemotion'	减少动画
+b'menu_windows_indicators'	指示器
+b'menu_sort'	排序方式
+b'visuals_preview_customize'	自定义
+b'visuals_preview_removeitem'	移除项目
+b'visuals_preview_items'	ESP 项目
+b'visuals_preview_items_universalscaling'	通用 DPI 缩放
+b'visuals_preview_items_universalscaling_tooltip'	关闭时，ESP 项目会单独缩放
+b'visuals_preview_category_main'	主要
+b'visuals_preview_category_flags'	标记
+b'visuals_preview_category_weapon'	武器
+b'visuals_preview_category_aimbot'	自瞄
+b'visuals_preview_category_extensions'	扩展
+b'visuals_preview_item_tooltip'	· 按住 M1 移动项目\n· 使用 M2 自定义项目\n· 使用鼠标滚轮调整大小
+b'visuals_preview_item_bar_background'	背景
+b'visuals_preview_item_bar_shadow'	阴影
+b'visuals_preview_item_bar_format'	格式
+b'visuals_preview_item_bar_format_hidden'	隐藏
+b'visuals_preview_item_bar_format_absolute'	绝对值
+b'visuals_preview_item_bar_format_percentage'	百分比
+b'visuals_preview_item_text_font'	字体
+b'visuals_preview_item_text_font_default'	常规
+b'visuals_preview_item_text_font_small'	小号
+b'visuals_preview_item_text_font_console'	等宽
+b'visuals_preview_item_text_font_bold'	粗体
+b'visuals_preview_item_text_case'	大小写
+b'visuals_preview_item_text_case_default'	默认
+b'visuals_preview_item_text_case_upper'	大写
+b'visuals_preview_item_text_case_lower'	小写
+b'tab_extensions'	扩展
+b'section_aimbot'	自瞄
+b'aimbot_panel_weaponpresets'	武器预设
+b'aimbot_panel_weaponpresets_tooltip'	可以为特定武器单独制作配置
+b'aimbot_panel_weaponpresets_group_create'	创建分组
+b'aimbot_panel_weaponpresets_group_defaultname'	未命名
+b'aimbot_panel_weaponpresets_group_global'	全局
+b'aimbot_panel_weaponpresets_group_autosnipers'	连狙
+b'aimbot_panel_weaponpresets_group_ssg08'	SSG-08
+b'aimbot_panel_weaponpresets_group_awp'	AWP
+b'aimbot_panel_weaponpresets_group_deagle'	Desert Eagle
+b'aimbot_panel_weaponpresets_group_revolver'	R8 Revolver
+b'aimbot_panel_weaponpresets_group_pistols'	手枪
+b'aimbot_panel_weaponpresets_group_rifles'	步枪
+b'aimbot_panel_weaponpresets_group_snipers'	狙击枪
+b'aimbot_panel_weaponpresets_group_smgs'	冲锋枪
+b'aimbot_panel_weaponpresets_group_shotguns'	霰弹枪
+b'aimbot_panel_weaponpresets_group_machineguns'	机枪
+b'aimbot_panel_weaponpresets_group_taser'	电击枪
+b'aimbot_hitboxes_head'	头部
+b'aimbot_hitboxes_chest'	胸部
+b'aimbot_hitboxes_stomach'	腹部
+b'aimbot_hitboxes_arms'	手臂
+b'aimbot_hitboxes_legs'	腿部
+b'aimbot_hitboxes_feet'	脚部
+b'aimbot_hitchance_seeded'	种子
+b'aimbot_minimumdamage_forcelethal'	FL
+b'aimbot_minimumdamage_triggersync'	同步
+b'aimbot_nospread_legitimacythreshold'	合法性阈值
+b'aimbot_nospread_legitimacythreshold_tooltip'	当前射击合法性的最小阈值。数值越低，允许的极端射击越多.
+b'aimbot_nospread_legitimacythreshold_unlimited'	无限
+b'tab_ragebot'	暴力
+b'group_ragebot_main'	主要
+b'group_ragebot_other'	其他
+b'group_ragebot_selection'	选择
+b'group_ragebot_antiaim'	反自瞄
+b'ragebot_nospread_incompatible'	此功能与“移除扩散”选项不兼容。
+b'ragebot_safemode_incompatible'	启用安全模式时无法使用此功能。
+b'ragebot_legitbot_incompatible'	此功能无法与 Legit 自动扳机或自动武器一起使用。
+b'ragebot_main_silentaim'	静默射击
+b'ragebot_main_refineshot'	优化开火
+b'ragebot_main_automaticfire'	自动开火
+b'ragebot_main_limiters'	限制器
+b'ragebot_main_limiters_off'	关闭
+b'ragebot_main_limiters_aimfov'	瞄准视野
+b'ragebot_main_limiters_aimspeed'	瞄准速度
+b'ragebot_main_limiters_aimspeed_instant'	瞬间
+b'ragebot_main_limiters_reactiontime'	反应时间
+b'ragebot_main_limiters_killdelay'	击杀延迟
+b'ragebot_main_limiters_maxwalls'	最大穿墙数
+b'ragebot_main_limiters_backtrack'	回溯
+b'ragebot_main_limiters_selftrack'	自我追踪
+b'ragebot_main_limiters_aimnearest'	瞄准最近目标
+b'ragebot_main_fieldofview'	自瞄范围
+b'enabled_tooltip'	Rage 自瞄功能的总开关
+b'ragebot_main_refineshot_tooltip'	调整自瞄处理以降低延迟。\n\n- “延迟”提供最低延迟，但可能明显影响性能\n- “性能”整体提升性能，但在低 FPS 或不稳定 FPS 下可能出现问题
+b'ragebot_main_automaticfire_tooltip'	当敌人位于视野范围内并被瞄准时自动开火
+b'ragebot_main_silentaim_tooltip'	让自瞄在不改变镜头角度的情况下工作
+b'ragebot_main_limiters_aimfov_tooltip'	在此视野角度内，自瞄将立即开火
+b'ragebot_main_limiters_aimspeed_tooltip'	每 tick 的最大旋转角度
+b'ragebot_main_limiters_maxwalls_tooltip'	自瞄可穿透射击的最大墙壁数量
+b'ragebot_main_limiters_backtrack_tooltip'	自瞄可回溯的最大 tick 数
+b'ragebot_main_fieldofview_tooltip'	Ragebot 生效的视角范围
+b'ragebot_selection_hitboxes_tooltip'	自瞄会识别并瞄准的身体部位
+b'ragebot_selection_hitchance_tooltip'	开枪前要求的最低命中概率
+b'ragebot_selection_hitchance_forceshot_tooltip'	当武器在当前状态达到最高精度时，使用“最低命中率”而不是主命中率
+b'ragebot_selection_extrapolation_tooltip'	尝试根据敌人的移动规律预测其位置。数值代表外推预测的激进程度，数值越高越可能导致脱靶增多
+b'ragebot_selection_minhitchance_tooltip'	启用“强制开枪”时允许的最低命中概率
+b'ragebot_selection_minimumdamage_tooltip'	开枪所需的最低 HP 伤害\n\n“FL”表示 Force Lethal，会把最低伤害设为两枪击杀目标所需的数值。适合配合双发使用。\n\n如果最低伤害高于目标生命值，自瞄会尝试至少造成等同于目标生命值的伤害
+b'ragebot_selection_quickstop_tooltip'	自动停止玩家移动以提高射击精度\n\n- “空中”会在到达跳跃最高点前尽量降低水平速度，适合跳狙\n- “落地时”会在自瞄能快速开枪时阻止连跳\n- “两枪之间”即使武器尚未准备好开火也会停住你\n
+b'ragebot_selection_quickscope_tooltip'	开枪前自动开镜以提高精度
+b'ragebot_other_history_tooltip'	操控延迟补偿系统，射击敌人过去的位置。更高设置可能影响帧率。
+b'ragebot_other_delayshot_tooltip'	延迟开枪以等待更好的机会
+b'ragebot_other_removespread_tooltip'	在已知武器扩散随机种子的情况下消除武器扩散。
+b'ragebot_other_duckpeekassist_tooltip'	启用后会让你保持蹲下，直到自瞄能从站立视角开枪，并且耐力足以快速起身
+b'ragebot_other_quickpeekassist_tooltip'	Peek 后自动撤回
+b'ragebot_other_quickpeekassist_allowmovement_tooltip'	按下移动键时停止撤回
+b'ragebot_other_quickpeekassist_fullstop_tooltip'	让你在peek时减少暴露
+b'ragebot_other_doubleprecision_tooltip'	加快武器精度恢复速度，但可能影响移动手感。
+b'ragebot_other_doubletap_tooltip'	利用武器机制缺陷，使你无视武器射速快速打出两枪
+b'ragebot_selection_prefer'	优先
+b'ragebot_selection_prefer_hitchance'	命中率
+b'ragebot_selection_prefer_damage'	伤害
+b'ragebot_selection_hitboxes'	命中盒
+b'ragebot_selection_hitchance'	命中率
+b'ragebot_selection_hitchance_forceshot'	强制射击
+b'ragebot_selection_minhitchance'	最低命中率
+b'ragebot_selection_extrapolation'	外推预测率
+b'ragebot_selection_extrapolation_off'	关闭
+b'ragebot_selection_minimumdamage'	最低伤害
+b'ragebot_selection_quickstop'	自动急停
+b'ragebot_selection_quickstop_options'	##选项
+b'ragebot_selection_quickstop_options_inair'	空中
+b'ragebot_selection_quickstop_options_onland'	落地时
+b'ragebot_selection_quickstop_options_betweenshots'	两枪之间
+b'ragebot_selection_quickscope'	快速开镜
+b'ragebot_other_history'	回溯
+b'ragebot_other_history_low'	低
+b'ragebot_other_history_medium'	中
+b'ragebot_other_history_high'	高
+b'ragebot_other_history_maximum'	最大
+b'ragebot_other_delayshot'	延迟射击
+b'ragebot_other_delayshot_damage'	伤害
+b'ragebot_other_delayshot_hitchance'	命中率
+b'ragebot_other_delayshot_futureticks'	未来 Tick
+b'ragebot_other_removespread'	移除扩散
+b'ragebot_other_removespread_off'	关
+b'ragebot_other_removespread_seeded'	预测
+b'ragebot_other_removespread_full'	全部
+b'ragebot_other_duckpeekassist'	假蹲
+b'ragebot_other_quickpeekassist'	peek助手
+b'ragebot_other_quickpeekassist_retreatmode'	返回模式
+b'ragebot_other_quickpeekassist_retreatmode_onshot'	开枪后
+b'ragebot_other_quickpeekassist_retreatmode_onkeyrelease'	松开按键后
+b'ragebot_other_quickpeekassist_retreatmode_ongrenadethrow'	投掷物出手后
+b'ragebot_other_quickpeekassist_jumponretreat'	返回时跳跃
+b'ragebot_other_quickpeekassist_jumponretreat_off'	关闭
+b'ragebot_other_quickpeekassist_jumponretreat_always'	始终
+b'ragebot_other_quickpeekassist_jumponretreat_onlywhilestanding'	仅站立时
+b'ragebot_other_quickpeekassist_maxdistance'	最大距离
+b'ragebot_other_quickpeekassist_allowmovement'	允许移动
+b'ragebot_other_quickpeekassist_fullstop'	全停
+b'ragebot_other_doubleprecision'	双精度
+b'ragebot_other_doubletap'	双发
+b'ragebot_antiaim_tooltip'	控制身体水平方向\n\n- “朝向目标”会相对于当前威胁方向设置偏航\n- “本地视角”会相对于镜头设置偏航
+b'ragebot_antiaim_legmovement_tooltip'	移动时强制腿部使用滑步或行走动画
+b'ragebot_antiaim_suppressbreathinganimations_tooltip'	消除呼吸待机动作，让 Anti-Aim 下命中盒位置更稳定
+b'ragebot_antiaim_disableonuse_tooltip'	按下使用键时禁用 Anti-Aim，而不是仅在可交互时禁用
+b'ragebot_antiaim_fastweaponswitch_tooltip'	加快武器切换动画
+b'ragebot_antiaim_pitch_tooltip'	控制角色垂直角度
+b'ragebot_antiaim_yaw_tooltip'	控制身体水平方向\n\n- \"朝向目标\"：偏航角以当前目标方向为基准\n- \"跟随视角\"：偏航角以当前视角方向为基准
+b'ragebot_antiaim_yaw_avoidbackstab_tooltip'	自动强制面对持刀敌人
+b'ragebot_antiaim_yaw_autoadjust_tooltip'	尽可能尝试把头藏在身体后面
+b'ragebot_antiaim_yaw_jitter_tooltip'	加入设定角度变化
+b'ragebot_antiaim_yaw_spin_tooltip'	以设定速度持续旋转偏航
+b'ragebot_antiaim_mouseoverride_hotkey_tooltip'	锁定鼠标控制，当光标远离屏幕中心时可手动设置想要的偏航角度。松开按键应用角度；再次按下重置
+b'ragebot_antiaim_mouseoverride_base_tooltip'	- “朝向目标”会相对于当前威胁方向旋转设定偏航\n- “本地视角”会相对于镜头旋转设定偏航\n- “静态”会把设定偏航锁定为绝对旋转
+b'ragebot_antiaim_legmovement'	腿部动作
+b'ragebot_antiaim_legmovement_off'	关闭
+b'ragebot_antiaim_legmovement_sliding'	滑步
+b'ragebot_antiaim_legmovement_walking'	行走
+b'ragebot_antiaim_suppressbreathinganimations'	抑制呼吸动画
+b'ragebot_antiaim_disableonuse'	使用键时禁用
+b'ragebot_antiaim_fastweaponswitch'	快速切换武器
+b'ragebot_antiaim_pitch'	俯仰
+b'ragebot_antiaim_pitch_value_off'	关闭
+b'ragebot_antiaim_pitch_value_down'	向下
+b'ragebot_antiaim_pitch_value_up'	向上
+b'ragebot_antiaim_pitch_value_zero'	归零
+b'ragebot_antiaim_pitch_value_jitter'	抖动
+b'ragebot_antiaim_pitch_value_custom'	自定义
+b'ragebot_antiaim_pitch_offset'	数值
+b'ragebot_antiaim_yaw'	偏航
+b'ragebot_antiaim_yaw_value_off'	关闭
+b'ragebot_antiaim_yaw_value_attargets'	朝向目标
+b'ragebot_antiaim_yaw_value_localview'	本地视角
+b'ragebot_antiaim_yaw_avoidbackstab'	防背刺
+b'ragebot_antiaim_yaw_autoadjust'	自动调整
+b'ragebot_antiaim_yaw_offset'	偏移
+b'ragebot_antiaim_yaw_jitter'	抖动
+b'ragebot_antiaim_yaw_jitter_base'	基础
+b'ragebot_antiaim_yaw_jitter_base_offset'	偏移
+b'ragebot_antiaim_yaw_jitter_base_center'	中心
+b'ragebot_antiaim_yaw_jitter_base_random'	随机
+b'ragebot_antiaim_yaw_jitter_base_3way'	3-Way
+b'ragebot_antiaim_yaw_jitter_disablers'	禁用条件
+b'ragebot_antiaim_yaw_jitter_disablers_inair'	空中
+b'ragebot_antiaim_yaw_jitter_disablers_freestanding'	自由站位
+b'ragebot_antiaim_yaw_jitter_disablers_mouseoverride'	鼠标覆盖
+b'ragebot_antiaim_yaw_jitter_offset'	偏移
+b'ragebot_antiaim_yaw_spin'	旋转
+b'ragebot_antiaim_mouseoverride'	鼠标覆盖
+b'ragebot_antiaim_mouseoverride_hotkey'	热键
+b'ragebot_antiaim_mouseoverride_base'	基础
+b'ragebot_antiaim_mouseoverride_base_attargets'	朝向目标
+b'ragebot_antiaim_mouseoverride_base_localview'	本地视角
+b'ragebot_antiaim_mouseoverride_base_static'	静态
+b'ragebot_antiaim_mouseoverride_sensitivity'	灵敏度
+b'ragebot_antiaim_mouseoverride_deadzone'	死区
+b'ragebot_antiaim_mouseoverride_style'	样式
+b'ragebot_antiaim_mouseoverride_style_default'	默认
+b'ragebot_antiaim_mouseoverride_style_fadeout'	淡出
+b'tab_legitbot'	合法
+b'group_legitbot_main'	主要
+b'group_legitbot_aimbot'	自瞄
+b'group_legitbot_triggerbot'	扳机
+b'group_legitbot_other'	其他
+b'legitbot_enabled_tooltip'	Legitbot 功能的总开关
+b'legitbot_visualize'	可视化
+b'legitbot_visualize_tooltip'	通过可视化设置简化 Legitbot 配置
+b'legitbot_visualize_target'	目标
+b'legitbot_visualize_fieldofview'	视野范围
+b'legitbot_visualize_hitboxes'	命中盒
+b'legitbot_visualize_hitboxes_highpriority'	高优先级
+b'legitbot_visualize_hitboxes_lowpriority'	低优先级
+b'legitbot_visualize_recoil'	后坐力
+b'legitbot_visualize_recoil_original'	原始
+b'legitbot_visualize_recoil_compensated'	已补偿
+b'legitbot_visualize_velocity'	速度
+b'legitbot_visualize_velocity_speed'	速度
+b'legitbot_visualize_velocity_jump'	跳跃
+b'legitbot_visualize_velocity_ground'	地面
+b'legitbot_conditions'	条件
+b'legitbot_conditions_throughwalls'	穿墙
+b'legitbot_conditions_throughsmokes'	穿烟
+b'legitbot_conditions_whileblind'	致盲时
+b'legitbot_conditions_whileinair'	空中时
+b'legitbot_conditions_onlywhilescoped'	仅开镜时
+b'legitbot_conditions_onlywhilecanshoot'	仅可开火时
+b'legitbot_conditions_penetrationlimit'	穿透限制
+b'legitbot_conditions_penetrationlimit_tooltip'	Legitbot 扫描目标时允许穿透的最大墙体数量
+b'legitbot_conditions_smokethreshold'	烟雾阈值
+b'legitbot_conditions_smokethreshold_tooltip'	通往目标路径上允许的最大烟雾浓度。100% 对应完全展开的烟雾。
+b'legitbot_conditions_flashthreshold'	闪光阈值
+b'legitbot_conditions_flashthreshold_tooltip'	允许的最大玩家致盲程度。100% 对应完全白屏。
+b'legitbot_randomize'	随机化
+b'legitbot_randomize_tooltip'	为所有设置和时机加入噪声，模拟人类不完美操作，用于降低被检测概率。
+b'legitbot_randomize_none'	无
+b'legitbot_randomize_low'	低
+b'legitbot_randomize_high'	高
+b'legitbot_automaticweapons'	自动武器
+b'legitbot_automaticweapons_tooltip'	允许使用手枪、霰弹枪和狙击枪等非自动武器进行连发
+b'legitbot_automaticweapons_interval'	间隔
+b'legitbot_quickscope'	快速开镜
+b'legitbot_quickscope_tooltip'	自动开镜以提高精度
+b'legitbot_quickscope_automaticunzoom'	自动关镜
+b'legitbot_recoilcontrol'	压枪控制
+b'legitbot_recoilcontrol_standalone'	独立压枪控制
+b'legitbot_recoilcontrol_standalone_tooltip'	独立于自瞄控制武器后坐力
+b'legitbot_recoilcontrol_startbullet'	起始子弹
+b'legitbot_recoilcontrol_startbullet_tooltip'	开始启用后坐补偿的子弹编号
+b'legitbot_recoilcontrol_vertical'	垂直
+b'legitbot_recoilcontrol_horizontal'	水平
+b'legitbot_recoilcontrol_dampening'	阻尼
+b'legitbot_recoilcontrol_dampening_tooltip'	模拟人类对后坐变化的反应时间。\n这会让补偿轨迹更平滑、不那么完美。
+b'legitbot_recoilcontrol_crosshairrecovery'	准星回正
+b'legitbot_recoilcontrol_crosshairrecovery_tooltip'	扫射结束后将准星恢复到初始位置
+b'legitbot_aimbot_enabled_tooltip'	自动瞄准敌人\n按武器分组单独配置
+b'legitbot_aimbot_activation'	激活方式
+b'legitbot_aimbot_activation_tooltip'	自瞄激活模式\n\n- “辅助”会根据用户鼠标移动帮助瞄准，朝目标移动会被自瞄放大\n- “攻击时”会在按住攻击键（鼠标左键）时以恒定速度瞄准，并忽略用户鼠标移动\n- “始终开启”会无附加条件以恒定速度瞄准，适合配合热键使用\n
+b'legitbot_aimbot_activation_assisted'	辅助
+b'legitbot_aimbot_activation_onattack'	攻击时
+b'legitbot_aimbot_activation_alwayson'	始终开启
+b'legitbot_aimbot_hitboxes'	命中盒
+b'legitbot_aimbot_hitboxes_tooltip'	自瞄会识别并瞄准的身体部位。\n一个命中盒内可使用多个瞄准点。
+b'legitbot_aimbot_hitboxes_prefercenter'	优先中心
+b'legitbot_aimbot_hitboxes_prefercenter_tooltip'	启用后，离中心更近的点拥有更高优先级，并会优先检查。
+b'legitbot_aimbot_fieldofview'	视野范围
+b'legitbot_aimbot_fieldofview_tooltip'	自瞄会响应的视野范围。\n基于到目标的角度距离。
+b'legitbot_aimbot_smoothing'	平滑
+b'legitbot_aimbot_smoothing_tooltip'	准星在目标之间移动的速度。\n数值越高，瞄准过程越慢。
+b'legitbot_aimbot_firstbulletdelay'	首发延迟
+b'legitbot_aimbot_firstbulletdelay_tooltip'	允许延迟攻击，直到准星锁定目标。\n仅在视野内有目标时激活。
+b'legitbot_aimbot_curvefactor'	轨迹曲率系数
+b'legitbot_aimbot_curvefactor_tooltip'	瞄准敌人时移动轨迹的弯曲程度。数值越低，瞄准路径越接近直线
+b'legitbot_aimbot_easingout'	缓出系数
+b'legitbot_aimbot_easingout_tooltip'	控制瞄准靠近目标时的减速效果。数值越高，减速生效范围越大
+b'legitbot_aimbot_recoilcontrol_tooltip'	瞄准敌人时考虑后坐力。\n关闭后会使用独立压枪设置。
+b'legitbot_aimbot_reactiontime'	反应时间
+b'legitbot_aimbot_reactiontime_tooltip'	敌人出现在屏幕上后，Legitbot 开始反应前必须经过的时间
+b'legitbot_aimbot_targetswitchdelay'	切换目标延迟
+b'legitbot_aimbot_targetswitchdelay_tooltip'	击杀或丢失目标后，自瞄切换到下一个目标前必须经过的时间
+b'legitbot_aimbot_minimumdamage'	最低伤害
+b'legitbot_aimbot_minimumdamage_tooltip'	开始瞄准所需的最低 HP 伤害\n\n- “自动”会根据武器、射速和目标生命值计算最低伤害\n- “HP+N”会把最低伤害设为目标生命值加 N\n- “同步”使用自动扳机的最低伤害值
+b'legitbot_aimbot_quickstop'	急停
+b'legitbot_aimbot_quickstop_fullstop'	完全停止
+b'legitbot_aimbot_quickstop_tooltip'	检测到敌人时快速停止。
+b'legitbot_aimbot_mouseoverride'	鼠标覆盖
+b'legitbot_aimbot_mouseoverride_tooltip'	控制自瞄锁定目标与玩家手动输入之间的混合权重。数值越高，自瞄拥有越高控制权
+b'legitbot_triggerbot_enabled_tooltip'	准星到达敌人时自动开火。\n按武器分组单独配置。
+b'legitbot_triggerbot_hitboxes'	命中盒
+b'legitbot_triggerbot_hitboxes_tooltip'	可射击的身体部位。\n头部和身体同为高优先级，四肢优先级较低。
+b'legitbot_triggerbot_hitboxes_forcecenter'	强制中心
+b'legitbot_triggerbot_hitboxes_forcecenter_tooltip'	启用后，自动扳机只会射击命中盒中心。\n自瞄也只会瞄准中心部分。
+b'legitbot_triggerbot_hitchance'	命中率
+b'legitbot_triggerbot_hitchance_tooltip'	开枪前要求的最低命中概率。\n计算基于武器扩散和不精准度。\n\n- “种子”是一种特殊模式，可精确预测当前开枪并保证命中
+b'legitbot_triggerbot_hitchance_ignorespread'	忽略扩散
+b'legitbot_triggerbot_minimumdamage'	最低伤害
+b'legitbot_triggerbot_minimumdamage_tooltip'	开始瞄准或开枪所需的最低 HP 伤害\n\n- “自动”会根据武器、射速和目标生命值计算最低伤害\n- “HP+N”会把最低伤害设为目标生命值加 N
+b'legitbot_triggerbot_capturedelay'	捕获延迟
+b'legitbot_triggerbot_capturedelay_tooltip'	开枪前准星必须停留在目标上的最短时间
+b'legitbot_triggerbot_bursttime'	连发时间
+b'legitbot_triggerbot_bursttime_tooltip'	开火时按住攻击键的持续时间
+b'section_common'	通用
+b'tab_visuals'	视觉
+b'tab_visuals_players'	玩家
+b'tab_visuals_enemies'	敌人
+b'tab_visuals_teammates'	队友
+b'tab_visuals_world'	世界
+b'group_visuals_enemies_options'	敌人
+b'group_visuals_enemies_model'	敌人模型
+b'group_visuals_enemies_esp'	敌人 ESP
+b'group_visuals_teammate_options'	队友
+b'group_visuals_teammate_model'	队友模型
+b'group_visuals_teammate_esp'	队友 ESP
+b'group_visuals_localplayer_model'	本地玩家模型
+b'group_visuals_world_view'	视角
+b'group_visuals_world_worldesp'	世界 ESP
+b'group_visuals_world_hud'	HUD
+b'group_visuals_world_miscellaneous'	杂项
+b'group_visuals_world_miscellaneous_ambience_effects'	效果
+b'visuals_preview_item_boundingbox'	方框
+b'visuals_preview_item_name'	名称
+b'visuals_preview_item_name_avatar'	显示头像
+b'visuals_preview_item_healthbar'	血量条
+b'visuals_preview_health_expected_damage'	预期伤害
+b'visuals_preview_health_damage_he'	手雷
+b'visuals_preview_health_damage_bombs'	炸弹
+b'visuals_preview_health_damage_molotovs'	燃烧瓶
+b'visuals_preview_health_damage_infernos'	火焰
+b'visuals_preview_health_expected_damage_tooltip'	显示所选伤害来源合计的预计生命值损失。\n- “手雷”包括已投掷的手雷，以及在“手雷轨迹”或“自动投掷手雷”提供预测时你手持的手雷。\n- “燃烧瓶”包括已投掷的燃烧瓶；“火焰”包括正在燃烧的火焰。接触火焰会按服务器设置显示每个来源一秒的基础伤害，不计算伤害递增或持续时间。\n- 炸弹伤害仅在距爆炸 5 秒或更短时显示，参与计算的炸弹将决定脉冲速度。\n- “继承”使用伤害区间起始时的血条颜色；“自定义”使用两种自选的脉冲颜色。
+b'visuals_preview_health_damage_inherit'	继承
+b'visuals_preview_health_damage_custom'	自定义
+b'visuals_preview_health_damage_pulse'	脉冲颜色
+b'visuals_preview_health_damage_start'	脉冲起始
+b'visuals_preview_health_damage_peak'	脉冲峰值
+b'visuals_preview_item_ammobar'	弹药条
+b'visuals_preview_item_readinessbar'	就绪条
+b'visuals_preview_item_skeleton'	骨骼
+b'visuals_preview_item_unarmored'	无护甲
+b'visuals_preview_item_unarmored_color_separate'	分离
+b'visuals_preview_item_unarmored_color_separate_noarmor'	无护甲
+b'visuals_preview_item_unarmored_color_separate_nohelmet'	无头盔
+b'visuals_preview_item_blind'	致盲
+b'visuals_preview_item_scoped'	开镜
+b'visuals_preview_item_reload'	换弹
+b'visuals_preview_item_bomb'	炸弹
+b'visuals_preview_item_hostage'	人质
+b'visuals_preview_item_distance'	距离
+b'visuals_preview_item_hitchance'	命中率
+b'visuals_preview_item_defuse'	拆弹
+b'visuals_preview_item_pinpulled'	已拔保险
+b'visuals_preview_item_vulnerable'	易受伤
+b'visuals_preview_item_immunity'	无敌
+b'visuals_preview_item_money'	金钱
+b'visuals_preview_item_delay'	延迟
+b'visuals_preview_item_slowed'	减速
+b'visuals_preview_item_orderpriority'	排序优先级
+b'visuals_preview_item_text'	文本
+b'visuals_preview_item_icon'	图标
+b'visuals_preview_item_icon_selection'	选择
+b'visuals_preview_item_icon_selection_weapon'	武器
+b'visuals_preview_item_icon_selection_grenades'	投掷物
+b'visuals_preview_item_icon_dimming'	变暗
+b'visuals_preview_item_icon_dimming_ondeploy'	切出时
+b'visuals_preview_item_icon_dimming_onreload'	换弹时
+b'visuals_preview_item_icon_dimming_onemptyclip'	空弹匣时
+b'visuals_preview_item_icon_ammocliprect'	弹匣矩形
+b'visuals_preview_item_icon_shownumbersonlowammo'	低弹药显示数字
+b'visuals_preview_item_icon_showallgrenades'	显示所有投掷物
+b'visuals_preview_item_icon_pinpulled'	已拔保险
+b'visuals_preview_item_icon_inverted'	反色
+b'visuals_preview_item_defuser'	拆弹器
+b'visuals_preview_item_taser'	电击枪
+b'visuals_preview_item_taser_inhandscolor'	手持颜色
+b'visuals_preview_item_hitboxes'	命中盒
+b'visuals_preview_item_hitboxes_available'	可用
+b'visuals_preview_item_hitboxes_selected'	已选择
+b'visuals_preview_item_exploit'	Exploit
+b'visuals_preview_item_extrapolating'	外推中
+b'visuals_common_duration'	持续时间
+b'visuals_chams_overlay'	叠加
+b'visuals_chams_disabled'	禁用
+b'visuals_chams_shaded'	阴影
+b'visuals_chams_solid'	实心
+b'visuals_chams_glow'	发光
+b'visuals_chams_glowoutline'	发光轮廓
+b'visuals_chams_iridescent'	彩虹
+b'visuals_chams_waterflow'	水流
+b'visuals_chams_glossy'	光泽
+b'visuals_chams_mateditor'	材质编辑器
+b'visuals_chams_metalness'	金属度
+b'visuals_chams_roughness'	粗糙度
+b'visuals_chams_falloff'	衰减
+b'visuals_chams_fresnelfilling'	菲涅尔填充
+b'visuals_chams_exponent'	指数
+b'visuals_chams_speed'	速度
+b'visuals_chams_tint'	色调
+b'visuals_chams_strength'	强度
+b'visuals_enemies_options_enabled'	启用
+b'visuals_enemies_options_offscreenarrow'	屏外箭头
+b'visuals_enemies_options_offscreenarrow_color_background'	背景
+b'visuals_enemies_options_offscreenarrow_color_shadow'	阴影
+b'visuals_enemies_options_offscreenarrow_size'	大小
+b'visuals_enemies_options_offscreenarrow_radius'	半径
+b'visuals_enemies_options_sounds'	声音
+b'visuals_enemies_model_player'	玩家
+b'visuals_enemies_model_playerbehindwalls'	墙后
+b'visuals_enemies_model_ragdolls_visibility'	可见性
+b'visuals_enemies_model_ragdolls_visibility_visible'	可见
+b'visuals_enemies_model_ragdolls_visibility_behindwalls'	墙后
+b'visuals_enemies_model_ragdolls_glow'	发光
+b'visuals_enemies_model_onshot'	开枪后
+b'visuals_enemies_model_onshot_glow'	发光
+b'visuals_enemies_model_history'	回溯
+b'visuals_enemies_model_history_glow'	发光
+b'visuals_enemies_model_ragdolls'	布娃娃
+b'visuals_enemies_model_kill_effect'	击杀特效
+b'visuals_enemies_model_kill_effect_spread'	扩散强度
+b'visuals_enemies_model_kill_effect_speed'	速度
+b'visuals_enemies_model_glow'	发光
+b'visuals_teammate_options_enabled'	启用
+b'visuals_teammate_model_player'	玩家
+b'visuals_teammate_model_playerbehindwalls'	墙后
+b'visuals_teammate_model_disablemodelrendering'	禁用模型渲染
+b'visuals_teammate_model_glow'	发光
+b'visuals_localplayer_model'	模型
+b'visuals_localplayer_model_player'	玩家
+b'visuals_localplayer_model_player_skeleton'	骨骼
+b'visuals_localplayer_model_player_glow'	发光
+b'visuals_localplayer_model_arms'	手臂
+b'visuals_localplayer_model_gloves'	手套
+b'visuals_localplayer_weapon'	武器
+b'visuals_localplayer_weapon_settings'	设置
+b'visuals_localplayer_weapon_settings_colorizestattrak'	StatTrak 染色
+b'visuals_localplayer_weapon_settings_colorizestattrak_weapon'	武器
+b'visuals_localplayer_weapon_settings_colorizestattrak_knife'	刀
+b'visuals_localplayer_weapon_keychain'	挂件
+b'visuals_localplayer_transparency'	透明度
+b'visuals_localplayer_transparency_settings'	设置
+b'visuals_localplayer_transparency_settings_value'	数值
+b'visuals_localplayer_transparency_modes'	模式
+b'visuals_localplayer_transparency_modes_whilescoped'	开镜时
+b'visuals_localplayer_transparency_modes_whilescoped_off'	关闭
+b'visuals_localplayer_transparency_modes_whilescoped_on'	开启
+b'visuals_localplayer_transparency_modes_whilescoped_onrezoom'	开启 + 重新开镜
+b'visuals_localplayer_transparency_modes_heldgrenade'	手持投掷物
+b'visuals_localplayer_transparency_modes_closetowall'	靠近墙体
+b'visuals_localplayer_transparency_modes_teammateinview'	视野内队友
+b'visuals_world_view_viewoptions'	视角选项
+b'visuals_world_view_viewoptions_overridefov'	覆盖 FOV
+b'visuals_world_view_viewoptions_overridefov_value'	数值
+b'visuals_world_view_viewoptions_overrideaspectratio'	覆盖宽高比
+b'visuals_world_view_viewoptions_overrideeaspectratio_value'	数值
+b'visuals_world_view_viewoptions_overrideeaspectratio_scaling'	缩放
+b'visuals_world_view_viewoptions_overrideeaspectratio_scaling_horizontal'	水平
+b'visuals_world_view_viewoptions_overrideeaspectratio_scaling_vertical'	垂直
+b'visuals_world_view_viewoptions_disablelandingbob'	禁用落地晃动
+b'visuals_world_view_viewmodeloptions'	持枪模型选项
+b'visuals_world_view_viewmodeloptions_overridefov'	覆盖 FOV
+b'visuals_world_view_viewmodeloptions_overridefov_value'	数值
+b'visuals_world_view_viewmodeloptions_overrideposition'	覆盖位置
+b'visuals_world_view_viewmodeloptions_overrideposition_x'	X
+b'visuals_world_view_viewmodeloptions_overrideposition_y'	Y
+b'visuals_world_view_viewmodeloptions_overrideposition_z'	Z
+b'visuals_world_view_viewmodeloptions_overrideangles'	覆盖角度
+b'visuals_world_view_viewmodeloptions_overrideangles_pitch'	俯仰
+b'visuals_world_view_viewmodeloptions_overrideangles_yaw'	偏航
+b'visuals_world_view_viewmodeloptions_overrideangles_roll'	翻滚
+b'visuals_world_view_viewmodeloptions_overridemodifiers'	覆盖修饰器
+b'visuals_world_view_viewmodeloptions_overridemodifiers_bobbing'	摆动
+b'visuals_world_view_viewmodeloptions_overridemodifiers_rotationsway'	旋转摆动
+b'visuals_world_view_viewmodeloptions_overridemodifiers_velocitysway'	速度摇晃
+b'visuals_world_view_viewmodeloptions_overridemodifiers_inairoffset'	空中偏移
+b'visuals_world_view_viewmodeloptions_overridemodifiers_lowerweapon'	放低武器
+b'visuals_world_view_viewmodeloptions_overridemodifiers_ladderbob'	爬梯摇晃
+b'visuals_world_view_scopeoptions'	开镜选项
+b'visuals_world_view_scopeoptions_overridefov'	覆盖 FOV
+b'visuals_world_view_scopeoptions_overridefov_x1'	缩放 (x1)
+b'visuals_world_view_scopeoptions_overridefov_x2'	缩放 (x2)
+b'visuals_world_view_scopeoptions_showviewmodel'	显示持枪模型
+b'visuals_world_view_scopeoptions_forceviewmodelfov'	强制视角模型 FOV
+b'visuals_world_view_scopeoptions_forceviewmodelfov_tooltip'	强制 X2 倍镜使用 X1 倍镜的视角模型 FOV
+b'visuals_world_view_scopeoptions_instantscope'	瞬间开镜
+b'visuals_world_view_perspectiveoptions'	视角选项
+b'visuals_world_view_perspectiveoptions_forcethirdperson'	第三人称
+b'visuals_world_view_perspectiveoptions_forcethirdperson_disablers'	禁用条件
+b'visuals_world_view_perspectiveoptions_forcethirdperson_disablers_closetowall'	靠近墙体
+b'visuals_world_view_perspectiveoptions_forcethirdperson_disablers_holdinggrenade'	使用投掷物
+b'visuals_world_view_perspectiveoptions_forcethirdperson_distance'	距离
+b'visuals_world_view_perspectiveoptions_disableoverhead'	禁用头顶
+b'visuals_world_view_perspectiveoptions_disableoverhead_self'	自己
+b'visuals_world_view_perspectiveoptions_disableoverhead_teammates'	队友
+b'visuals_world_view_visualrecoil'	视觉后坐力
+b'visuals_world_view_visualrecoil_noshake'	无抖动
+b'visuals_world_view_visualrecoil_norecoil'	无后坐
+b'visuals_world_view_visualrecoil_noviewmodelrecoil'	无持枪模型后坐
+b'visuals_world_view_visualrecoil_noburstsway'	无连发摆动/下沉
+b'visuals_world_view_unlockspectating'	解锁观战
+b'visuals_world_view_unlockspectating_perspective'	视角
+b'visuals_world_view_unlockspectating_enemies'	敌人
+b'visuals_world_worldesp_bomb'	炸弹
+b'visuals_world_worldesp_bomb_bombdefused'	炸弹已拆除
+b'visuals_world_worldesp_bomb_colorizeeffects'	效果染色
+b'visuals_world_worldesp_bomb_colorizeeffects_explosion'	爆炸
+b'visuals_world_worldesp_bomb_colorizeeffects_light'	光照
+b'visuals_world_worldesp_bomb_bombindicator'	炸弹指示器
+b'visuals_world_worldesp_bomb_bombindicator_showsafedistance'	显示安全距离
+b'visuals_world_worldesp_bomb_defuseindicator'	拆弹指示器
+b'visuals_world_worldesp_bomb_defuser'	拆弹器
+b'visuals_world_worldesp_weapons'	武器
+b'visuals_world_worldesp_weapons_colorizeeffects'	效果染色
+b'visuals_world_worldesp_weapons_colorizeeffects_color_weapon'	武器
+b'visuals_world_worldesp_weapons_colorizeeffects_color_impact'	弹点
+b'visuals_world_worldesp_hostages'	人质
+b'visuals_world_worldesp_hostages_rescueindicator'	营救指示器
+b'visuals_world_worldesp_grenades'	投掷物
+b'visuals_world_worldesp_grenades_radiusoptions_fadeoffset'	淡化偏移
+b'visuals_world_worldesp_grenades_radiusoptions_gradientopacity'	渐变透明度
+b'visuals_world_worldesp_grenades_radiusoptions_outlineopacity'	轮廓透明度
+b'visuals_world_worldesp_grenades_radiusoptions_shadowopacity'	发光透明度
+b'visuals_world_worldesp_grenades_radiusoptions_glow'	发光
+b'visuals_world_worldesp_grenades_smokeradius'	烟雾范围
+b'visuals_world_worldesp_grenades_molotovradius'	燃烧弹范围
+b'visuals_world_worldesp_grenades_molotovradius_lethal'	致命
+b'visuals_world_worldesp_grenades_molotovradius_safe'	安全
+b'visuals_world_worldesp_grenades_projectileinfernoradius'	投掷物火焰范围
+b'visuals_world_worldesp_grenades_projectileinfernoradius_lethal'	致命范围
+b'visuals_world_worldesp_grenades_projectileinfernoradius_safe'	安全范围
+b'visuals_world_worldesp_grenades_colorizemolotov'	燃烧弹染色
+b'visuals_world_worldesp_grenades_colorizemolotov_disableinfernodecals'	禁用火焰贴花
+b'visuals_world_worldesp_grenades_colorizemolotov_lethal'	致命
+b'visuals_world_worldesp_grenades_colorizemolotov_safe'	安全
+b'visuals_world_worldesp_grenades_colorizesmoke'	烟雾染色
+b'visuals_world_worldesp_grenades_colorizesmoke_ct'	CT
+b'visuals_world_worldesp_grenades_colorizesmoke_t'	T
+b'visuals_world_worldesp_grenades_colorizeexplosion'	爆炸染色
+b'visuals_world_worldesp_grenades_effects'	特效
+b'visuals_world_worldesp_grenades_effects_he'	高爆手雷
+b'visuals_world_worldesp_grenades_effects_flash'	闪光弹
+b'visuals_world_worldesp_grenades_effects_smoke'	烟雾弹
+b'visuals_world_worldesp_grenades_effects_molotov'	燃烧瓶
+b'visuals_world_worldesp_grenades_effects_decoy'	诱饵弹
+b'visuals_world_worldesp_grenadetrajectory'	投掷物轨迹
+b'visuals_world_worldesp_grenadetrajectory_color_base'	基础
+b'visuals_world_worldesp_grenadetrajectory_color_hit'	命中
+b'visuals_world_worldesp_grenadetrajectory_color_teamdamage'	队友伤害
+b'visuals_world_worldesp_grenadetrajectory_exponent'	指数
+b'visuals_world_worldesp_grenadetrajectory_thickness'	粗细
+b'visuals_world_worldesp_grenadetrajectory_pointsthickness'	轨迹点粗细
+b'visuals_world_worldesp_grenadetrajectory_pointsthickness_tooltip'	“自动”将继承“粗细”的数值。
+b'visuals_world_worldesp_grenadetrajectory_shimmer'	微光
+b'visuals_world_worldesp_grenadetrajectory_shimmer_strength'	强度
+b'visuals_world_worldesp_grenadetrajectory_shimmer_localgrenade'	本地手雷
+b'visuals_world_worldesp_grenadetrajectory_throwngrenades'	已投掷的投掷物
+b'visuals_world_worldesp_grenadetrajectory_pinpulledonly'	仅拔保险时
+b'visuals_world_worldesp_grenadetrajectory_precisetrajectory'	精确轨迹
+b'visuals_world_worldesp_grenadetrajectory_precisetrajectory_tooltip'	显示精确轨迹，适合寻找燃烧弹边缘点位。此选项不影响投掷物预测精度，已投掷的投掷物默认强制启用，并且仅适用于手持投掷物。
+b'visuals_world_worldesp_grenadeproximitywarnings'	投掷物靠近警告
+b'visuals_world_worldesp_values_boundingbox'	方框
+b'visuals_world_worldesp_values_icon'	图标
+b'visuals_world_worldesp_values_text'	文本
+b'visuals_world_worldesp_values_progressbar'	进度条
+b'visuals_world_worldesp_values_timeremaining'	剩余时间
+b'visuals_world_worldesp_values_ammo'	弹药
+b'visuals_world_worldesp_values_damage'	伤害
+b'visuals_world_worldesp_values_distance'	距离
+b'visuals_world_worldesp_values_glow'	发光
+b'visuals_world_worldesp_values_trajectory'	轨迹
+b'visuals_world_worldesp_values_grenades_lethal'	致命
+b'visuals_world_worldesp_values_grenades_utility'	道具
+b'visuals_world_worldesp_values_universal_color'	使用通用颜色
+b'visuals_world_hud_radar'	雷达
+b'visuals_world_hud_radar_revealenemies'	显示敌人
+b'visuals_world_hud_radar_revealhostages'	显示人质
+b'visuals_world_hud_radar_revealbomb'	显示炸弹
+b'visuals_world_hud_radar_overrideplayerangles'	覆盖玩家角度
+b'visuals_world_hud_scopeoptions_scopeoverlay'	开镜覆盖
+b'visuals_world_hud_inaccuracyoverlay'	不精准度覆盖
+b'visuals_world_hud_inaccuracyoverlay_followrecoil'	跟随后坐
+b'visuals_world_hud_inaccuracyoverlay_onlyinscope'	仅开镜时
+b'visuals_world_hud_inaccuracyoverlay_invertfade'	反向淡化
+b'visuals_world_hud_inaccuracyoverlay_fadeoffset'	淡化偏移
+b'visuals_world_hud_scopeoptions_scopeoverlay_default'	默认
+b'visuals_world_hud_scopeoptions_scopeoverlay_lines'	线条
+b'visuals_world_hud_scopeoptions_scopeoverlay_none'	无
+b'visuals_world_hud_scopeoptions_scopeoverlay_selection'	选择
+b'visuals_world_hud_scopeoptions_scopeoverlay_selection_left'	左
+b'visuals_world_hud_scopeoptions_scopeoverlay_selection_right'	右
+b'visuals_world_hud_scopeoptions_scopeoverlay_selection_top'	上
+b'visuals_world_hud_scopeoptions_scopeoverlay_selection_bottom'	下
+b'visuals_world_hud_scopeoptions_scopeoverlay_rotation'	旋转
+b'visuals_world_hud_scopeoptions_scopeoverlay_rotation_none'	无
+b'visuals_world_hud_scopeoptions_scopeoverlay_rotation_tilted'	倾斜
+b'visuals_world_hud_scopeoptions_scopeoverlay_offset'	偏移
+b'visuals_world_hud_scopeoptions_scopeoverlay_size'	大小
+b'visuals_world_hud_scopeoptions_scopeoverlay_aspectratio'	宽高比
+b'visuals_world_hud_scopeoptions_scopeoverlay_spreadscale'	扩散缩放
+b'visuals_world_hud_scopeoptions_scopeoverlay_glow'	发光
+b'visuals_world_hud_scopeoptions_scopeoverlay_incompatible'	此选项与“默认”颜色模式不兼容。
+b'visuals_world_hud_deathnotices'	击杀通知
+b'visuals_world_hud_deathnotices_preservenotices'	保留通知
+b'visuals_world_hud_deathnotices_preservenotices_off'	关闭
+b'visuals_world_hud_deathnotices_preservenotices_kills'	击杀
+b'visuals_world_hud_deathnotices_preservenotices_killsandassists'	击杀和助攻
+b'visuals_world_hud_deathnotices_hideteammatesassists'	隐藏队友助攻
+b'visuals_world_hud_scoreboard'	计分板
+b'visuals_world_hud_scoreboard_appearance_opacity'	不透明度
+b'visuals_world_hud_scoreboard_appearance_width'	宽度
+b'visuals_world_hud_scoreboard_revealmoney'	显示金钱
+b'visuals_world_hud_scoreboard_revealranks'	显示段位
+b'visuals_world_hud_scoreboard_equipment'	装备
+b'visuals_world_hud_scoreboard_equipment_off'	关闭
+b'visuals_world_hud_scoreboard_equipment_enemyonly'	仅敌人
+b'visuals_world_hud_scoreboard_equipment_everyone'	所有人
+b'visuals_world_hud_scoreboard_equipment_primary'	主武器
+b'visuals_world_hud_scoreboard_equipment_secondary'	副武器
+b'visuals_world_hud_scoreboard_equipment_knife'	刀
+b'visuals_world_hud_scoreboard_equipment_taser'	电击枪
+b'visuals_world_hud_scoreboard_equipment_grenades'	投掷物
+b'visuals_world_hud_scoreboard_equipment_bomb'	炸弹
+b'visuals_world_hud_scoreboard_equipment_defusekit'	拆弹钳
+b'visuals_world_hud_scoreboard_equipment_armor'	护甲
+b'visuals_world_hud_scoreboard_equipment_other'	其他
+b'visuals_world_hud_crosshairs'	准星
+b'visuals_world_hud_crosshairs_forcesnipercrosshair'	强制狙击枪准星
+b'visuals_world_hud_crosshairs_forcewhilescoped'	开镜时强制显示
+b'visuals_world_hud_crosshairs_forcewhileholdingc4'	持有 C4 时强制显示
+b'visuals_world_hud_crosshairs_hidewhileholdingknife'	持刀时隐藏
+b'visuals_world_hud_crosshairs_hidewhileholdinggrenade'	持雷时隐藏
+b'visuals_world_hud_crosshairs_penetration'	穿透
+b'visuals_world_hud_crosshairs_penetration_base'	基础
+b'visuals_world_hud_crosshairs_penetration_penetrable'	可穿透
+b'visuals_world_hud_crosshairs_penetration_ontarget'	目标上
+b'visuals_world_miscellaneous_removals'	移除项
+b'visuals_world_miscellaneous_removals_hud'	HUD
+b'visuals_world_miscellaneous_removals_effects'	效果
+b'visuals_world_miscellaneous_removals_teamintro'	队伍入场
+b'visuals_world_miscellaneous_removals_hudpanoramadots'	HUD 全景点
+b'visuals_world_miscellaneous_removals_hudbottomgradient'	HUD 底部渐变
+b'visuals_world_miscellaneous_removals_huddamageindicator'	HUD 伤害指示
+b'visuals_world_miscellaneous_removals_hudserveradvertisements'	HUD 服务器广告
+b'visuals_world_miscellaneous_removals_flashbangeffect'	闪光弹效果
+b'visuals_world_miscellaneous_removals_smokerendering'	烟雾渲染
+b'visuals_world_miscellaneous_removals_firstpersonlegs'	第一人称腿部
+b'visuals_world_miscellaneous_removals_carriedhostage'	背负人质
+b'visuals_world_miscellaneous_removals_postprocessing'	后期处理
+b'visuals_world_miscellaneous_removals_watereffects'	水面效果
+b'visuals_world_miscellaneous_removals_bloodeffects'	血液效果
+b'visuals_world_miscellaneous_removals_decals'	贴花
+b'visuals_world_miscellaneous_removals_ragdolls'	布娃娃
+b'visuals_world_miscellaneous_removals_ragdolls_default'	默认
+b'visuals_world_miscellaneous_removals_ragdolls_remove'	移除
+b'visuals_world_miscellaneous_removals_ragdolls_force'	强制
+b'visuals_world_miscellaneous_removals_ragdolls_gravity'	重力
+b'visuals_world_miscellaneous_removals_ragdolls_friction'	摩擦
+b'visuals_world_miscellaneous_bullettracers'	子弹曳光
+b'visuals_world_miscellaneous_bullettracers_enemies'	敌人
+b'visuals_world_miscellaneous_bullettracers_teammates'	队友
+b'visuals_world_miscellaneous_bullettracers_localplayer'	本地玩家
+b'visuals_world_miscellaneous_bullettracers_universal'	使用共享设置
+b'visuals_world_miscellaneous_bullettracers_glow'	发光透明度
+b'visuals_world_miscellaneous_bullettracers_glowwidth'	发光宽度
+b'visuals_world_miscellaneous_bullettracers_glowradius'	发光半径
+b'visuals_world_miscellaneous_bullettracers_use3dscale'	使用 3D 缩放
+b'visuals_world_miscellaneous_bullettracers_thickness'	粗细
+b'visuals_world_miscellaneous_bullettracers_scale'	缩放
+b'visuals_world_miscellaneous_bulletimpacts'	子弹弹点
+b'visuals_world_miscellaneous_bulletimpacts_sparks'	弹着火花
+b'visuals_world_miscellaneous_bulletimpacts_sparks_color'	火花
+b'visuals_world_miscellaneous_bulletimpacts_sparks_glow'	发光
+b'visuals_world_miscellaneous_bulletimpacts_sparks_radius'	半径
+b'visuals_world_miscellaneous_bulletimpacts_sparks_count'	数量
+b'visuals_world_miscellaneous_bulletimpacts_sparks_spread'	扩散
+b'visuals_world_miscellaneous_bulletimpacts_sparks_height'	高度
+b'visuals_world_miscellaneous_bulletimpacts_sparks_lifetime'	持续时间
+b'visuals_world_miscellaneous_bulletimpacts_rounding'	圆角
+b'visuals_world_miscellaneous_bulletimpacts_shadow'	发光
+b'visuals_world_miscellaneous_bulletimpacts_fillopacity'	填充透明度
+b'visuals_world_miscellaneous_bulletimpacts_outlineopacity'	轮廓透明度
+b'visuals_world_miscellaneous_bulletimpacts_glowopacity'	发光透明度
+b'visuals_world_miscellaneous_bulletimpacts_scale'	缩放
+b'visuals_world_miscellaneous_bulletimpacts_clientcolor'	客户端
+b'visuals_world_miscellaneous_bulletimpacts_servercolor'	服务器
+b'visuals_world_miscellaneous_hitmarker'	命中标记
+b'visuals_world_miscellaneous_hitmarker_2d'	2D 标记
+b'visuals_world_miscellaneous_hitmarker_3d'	3D 标记
+b'visuals_world_miscellaneous_hitmarker_damage'	伤害标记
+b'visuals_world_miscellaneous_windows'	窗口
+b'visuals_world_miscellaneous_ambience'	环境
+b'visuals_world_miscellaneous_ambience_effects_nightmode'	夜间模式
+b'visuals_world_miscellaneous_ambience_effects_nightmode_overlaytransparency'	叠加透明度
+b'visuals_world_miscellaneous_ambience_effects_nightmode_colorizeprops'	物件染色
+b'visuals_world_miscellaneous_ambience_effects_exposure'	曝光
+b'visuals_world_miscellaneous_ambience_effects_exposure_adaptation'	自适应
+b'visuals_world_miscellaneous_ambience_effects_exposure_adaptation_map'	地图
+b'visuals_world_miscellaneous_ambience_effects_exposure_adaptation_adaptive'	自适应
+b'visuals_world_miscellaneous_ambience_effects_exposure_adaptation_fixed'	固定
+b'visuals_world_miscellaneous_ambience_effects_exposure_compensation'	补偿
+b'visuals_world_miscellaneous_ambience_effects_exposure_minimum'	最小值
+b'visuals_world_miscellaneous_ambience_effects_exposure_maximum'	最大值
+b'visuals_world_miscellaneous_ambience_effects_exposure_adaptationspeed'	适应速度
+b'visuals_world_miscellaneous_ambience_effects_exposure_fixed'	固定曝光
+b'visuals_world_miscellaneous_ambience_effects_fullbright'	全亮
+b'visuals_world_miscellaneous_ambience_effects_overridesky'	覆盖天空
+b'visuals_world_miscellaneous_ambience_effects_overridesky_color_sky'	天空
+b'visuals_world_miscellaneous_ambience_effects_overridesky_color_clouds'	云
+b'visuals_world_miscellaneous_ambience_effects_overridesky_color_sun'	太阳
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox'	天空盒
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_default'	默认
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_anubis'	Anubis
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_aztec'	Aztec
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_baggage'	Baggage
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_cloudy'	多云
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_dust2'	Dust 2
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_inferno'	Inferno
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_italy'	Italy
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_mirage'	Mirage
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_nuke'	Nuke
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_office'	Office
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_overpass'	Overpass
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_train'	Train
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_vertigo'	Vertigo
+b'visuals_world_miscellaneous_ambience_effects_overridesky_skybox_whistle'	Whistle
+b'visuals_world_miscellaneous_ambience_effects_overridesunlight'	覆盖阳光
+b'visuals_world_miscellaneous_ambience_effects_overridesunlight_illumination'	照明
+b'visuals_world_miscellaneous_ambience_effects_overridesunlight_reflection'	反射
+b'visuals_world_miscellaneous_ambience_effects_overridesunlight_method'	方式
+b'visuals_world_miscellaneous_ambience_effects_overridesunlight_overriderotation'	覆盖旋转
+b'visuals_world_miscellaneous_ambience_effects_overridesunlight_method_modulation'	调制
+b'visuals_world_miscellaneous_ambience_effects_overridesunlight_method_override'	覆盖
+b'visuals_world_miscellaneous_ambience_effects_overridefog'	覆盖雾效
+b'visuals_world_miscellaneous_ambience_effects_overridefog_distance'	距离
+b'visuals_world_miscellaneous_ambience_effects_overridefog_exponent'	指数
+b'visuals_world_miscellaneous_ambience_effects_overridefog_overrideskyboxfog'	覆盖天空盒雾效
+b'visuals_world_miscellaneous_ambience_effects_overridefog_overrideheight'	覆盖雾高度
+b'visuals_world_miscellaneous_ambience_effects_overridefog_overrideheight_exponent'	指数\n高度
+b'visuals_world_miscellaneous_ambience_effects_overridedof'	覆盖景深
+b'visuals_world_miscellaneous_ambience_effects_overridedof_mode'	模式
+b'visuals_world_miscellaneous_ambience_effects_overridedof_mode_tooltip'	选择固定对焦距离，或以准星位置作为对焦点。
+b'visuals_world_miscellaneous_ambience_effects_overridedof_mode_manual'	手动
+b'visuals_world_miscellaneous_ambience_effects_overridedof_mode_crosshair'	准星
+b'visuals_world_miscellaneous_ambience_effects_overridedof_quality'	质量
+b'visuals_world_miscellaneous_ambience_effects_overridedof_quality_tooltip'	在景深采样质量与渲染性能之间取舍。
+b'visuals_world_miscellaneous_ambience_effects_overridedof_quality_native'	原生
+b'visuals_world_miscellaneous_ambience_effects_overridedof_quality_balanced'	平衡
+b'visuals_world_miscellaneous_ambience_effects_overridedof_quality_performance'	性能优先
+b'visuals_world_miscellaneous_ambience_effects_overridedof_focusdistance'	对焦距离
+b'visuals_world_miscellaneous_ambience_effects_overridedof_focusdistance_tooltip'	设置摄像机到对焦区域中心的距离。
+b'visuals_world_miscellaneous_ambience_effects_overridedof_focusspeed'	对焦速度
+b'visuals_world_miscellaneous_ambience_effects_overridedof_focusspeed_tooltip'	控制准星对焦切换到更远目标的速度。
+b'visuals_world_miscellaneous_ambience_effects_overridedof_sharprange'	对焦范围
+b'visuals_world_miscellaneous_ambience_effects_overridedof_sharprange_tooltip'	设置对焦距离周围清晰区域的宽度。
+b'visuals_world_miscellaneous_ambience_effects_weather'	天气
+b'visuals_world_miscellaneous_ambience_effects_weather_rain'	雨
+b'visuals_world_miscellaneous_ambience_effects_weather_wind'	风
+b'visuals_world_miscellaneous_ambience_effects_weather_wind_direction'	方向
+b'visuals_world_miscellaneous_ambience_effects_weather_wind_direction_smooth'	平滑
+b'visuals_world_miscellaneous_ambience_effects_weather_wind_direction_tooltip'	“平滑”会使风向持续旋转变化
+b'visuals_world_miscellaneous_ambience_effects_weather_wind_particle_strength'	粒子强度
+b'visuals_world_miscellaneous_ambience_effects_weather_wind_turbulence'	粒子湍流
+b'visuals_world_miscellaneous_ambience_effects_weather_wind_max_tilt'	最大倾斜角度
+b'visuals_world_miscellaneous_ambience_effects_weather_wind_world_strength'	强度
+b'visuals_world_miscellaneous_ambience_effects_weather_thunder'	雷电
+b'visuals_world_miscellaneous_ambience_effects_weather_thunder_interval'	间隔
+b'visuals_world_miscellaneous_ambience_effects_weather_thunder_sound'	雷声
+b'visuals_world_miscellaneous_ambience_effects_weather_thunder_on_kill'	击杀时触发
+b'visuals_world_miscellaneous_ambience_effects_weather_rain_speed'	降雨速度
+b'visuals_world_miscellaneous_ambience_effects_weather_rain_center_bias'	居中偏移
+b'visuals_world_miscellaneous_ambience_effects_weather_rain_sound'	雨声
+b'visuals_world_miscellaneous_ambience_effects_weather_snow'	雪
+b'visuals_world_miscellaneous_ambience_effects_weather_modelwetness'	模型湿润度
+b'visuals_world_miscellaneous_ambience_effects_weather_modelwetness_rainstrength'	降雨强度
+b'visuals_world_miscellaneous_ambience_effects_weather_modelwetness_coverage'	湿润覆盖范围
+b'visuals_world_miscellaneous_ambience_effects_weather_modelwetness_drying'	干燥速度
+b'visuals_world_miscellaneous_ambience_effects_weather_modelwetness_ignoresky'	忽略天空曝光
+b'visuals_world_miscellaneous_ambience_effects_weather_options_color_primary'	主武器
+b'visuals_world_miscellaneous_ambience_effects_weather_options_color_glow'	发光
+b'visuals_world_miscellaneous_ambience_effects_weather_options_fallspeed'	下落速度
+b'visuals_world_miscellaneous_ambience_effects_weather_options_radius'	半径
+b'visuals_world_miscellaneous_ambience_effects_weather_options_density'	密度
+b'visuals_world_miscellaneous_ambience_effects_removals'	移除项
+b'visuals_world_miscellaneous_ambience_effects_removals_fog'	雾效
+b'visuals_world_miscellaneous_ambience_effects_removals_sunlight'	阳光
+b'visuals_world_miscellaneous_ambience_effects_removals_viewmodelsunlight'	视角模型阳光
+b'visuals_world_miscellaneous_ambience_effects_removals_barnlights'	灯具
+b'visuals_world_miscellaneous_ambience_effects_removals_dynamicshadows'	动态阴影
+b'visuals_world_miscellaneous_ambience_effects_removals_bakedshadows'	烘焙阴影
+b'visuals_world_miscellaneous_ambience_effects_removals_postprocessing'	后期处理
+b'visuals_world_miscellaneous_ambience_effects_removals_2dskybox'	2D 天空盒
+b'visuals_world_miscellaneous_ambience_effects_removals_3dskybox'	3D 天空盒
+b'visuals_world_miscellaneous_ambience_effects_removals_cableparticles'	线缆粒子
+b'visuals_world_miscellaneous_ambience_effects_overridescreentint'	覆盖屏幕色调
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection'	色彩校正
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_curve'	色调曲线
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_curve_linear'	线性
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_curve_filmic'	电影感
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_contrast'	对比度
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_highlights'	高光
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_shadows'	阴影
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_saturation'	饱和度
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_vibrance'	自然饱和度
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_temperature'	色温
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_tint'	色调
+b'visuals_world_miscellaneous_ambience_effects_colorcorrection_grayscale'	灰度
+b'visuals_world_miscellaneous_ambience_effects_overridebloom'	覆盖泛光
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_bloomstrength'	强度
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_screenbloomstrength'	屏幕强度
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_blurbloomstrength'	模糊强度
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_bloomthreshold'	阈值
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_bloomthresholdwidth'	阈值宽度
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_blurweight1'	模糊权重 1
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_blurweight2'	模糊权重 2
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_blurweight3'	模糊权重 3
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_blurweight4'	模糊权重 4
+b'visuals_world_miscellaneous_ambience_effects_overridebloom_blurweight5'	模糊权重 5
+b'visuals_world_miscellaneous_ambience_effects_overridecontrast'	覆盖对比度
+b'visuals_world_miscellaneous_ambience_effects_overridecontrast_strength'	强度
+b'visuals_world_miscellaneous_ambience_effects_overridecontrast_edgestrength'	边缘强度
+b'visuals_world_miscellaneous_ambience_effects_overridecontrast_vignettestart'	暗角开始
+b'visuals_world_miscellaneous_ambience_effects_overridecontrast_vignetteend'	暗角结束
+b'visuals_world_miscellaneous_ambience_effects_overridecontrast_vignetteblur'	暗角模糊
+b'visuals_world_miscellaneous_ambience_effects_overridevignette'	覆盖暗角
+b'visuals_world_miscellaneous_ambience_effects_overridevignette_strength'	强度
+b'visuals_world_miscellaneous_ambience_effects_overridevignette_radius'	半径
+b'visuals_world_miscellaneous_ambience_effects_overridevignette_roundness'	圆度
+b'visuals_world_miscellaneous_ambience_effects_overridevignette_feather'	羽化
+b'visuals_world_miscellaneous_ambience_effects_overridevignette_colortint'	颜色色调
+b'visuals_world_miscellaneous_ambience_selection'	地图选择
+b'visuals_world_miscellaneous_ambience_add'	添加
+b'visuals_world_miscellaneous_ambience_global'	全局
+b'visuals_world_miscellaneous_ambience_menu'	主菜单
+b'tab_visuals_tooltip'	配置 ESP、Chams 和世界修改等视觉功能
+b'tab_visuals_players_tooltip'	针对敌人和队友的玩家视觉功能
+b'tab_visuals_enemies_tooltip'	专门针对敌方玩家的视觉功能
+b'tab_visuals_teammates_tooltip'	专门针对队友玩家的视觉功能
+b'tab_visuals_world_tooltip'	世界和环境视觉修改
+b'group_visuals_enemies_options_tooltip'	敌方视觉功能的通用选项
+b'group_visuals_enemies_model_tooltip'	敌人模型渲染选项
+b'group_visuals_enemies_esp_tooltip'	敌人 ESP 功能
+b'group_visuals_teammate_options_tooltip'	队友视觉功能的通用选项
+b'group_visuals_teammate_model_tooltip'	队友模型渲染选项
+b'group_visuals_teammate_esp_tooltip'	队友 ESP 功能
+b'group_visuals_localplayer_model_tooltip'	本地玩家模型渲染选项
+b'group_visuals_world_view_tooltip'	镜头和视角修改
+b'group_visuals_world_worldesp_tooltip'	武器、投掷物等世界物体的 ESP 功能
+b'group_visuals_world_hud_tooltip'	HUD 修改和覆盖层
+b'group_visuals_world_miscellaneous_tooltip'	各种杂项视觉效果和修改
+b'group_visuals_world_miscellaneous_ambience_effects_tooltip'	灯光、天气和氛围等环境效果
+b'visuals_preview_item_boundingbox_tooltip'	围绕玩家命中盒绘制方框
+b'visuals_preview_item_name_tooltip'	显示玩家名称
+b'visuals_preview_item_name_avatar_tooltip'	在名称旁显示玩家头像
+b'visuals_preview_item_healthbar_tooltip'	显示玩家血量条
+b'visuals_preview_item_ammobar_tooltip'	显示武器弹药条
+b'visuals_preview_item_readinessbar_tooltip'	显示玩家就绪状态
+b'visuals_preview_item_skeleton_tooltip'	绘制玩家骨骼结构
+b'visuals_preview_item_unarmored_tooltip'	高亮没有护甲保护的玩家
+b'visuals_preview_item_blind_tooltip'	显示玩家被闪光弹致盲的状态
+b'visuals_preview_item_scoped_tooltip'	指示玩家正在使用开镜武器
+b'visuals_preview_item_reload_tooltip'	显示玩家正在换弹
+b'visuals_preview_item_bomb_tooltip'	高亮携带炸弹的玩家
+b'visuals_preview_item_hostage_tooltip'	显示人质相关信息
+b'visuals_preview_item_distance_tooltip'	显示到玩家的距离
+b'visuals_preview_item_defuse_tooltip'	显示玩家正在拆弹
+b'visuals_preview_item_pinpulled_tooltip'	指示投掷物保险已拔出
+b'visuals_preview_item_vulnerable_tooltip'	高亮易受伤玩家
+b'visuals_preview_item_immunity_tooltip'	显示玩家无敌状态
+b'visuals_preview_item_money_tooltip'	显示玩家金钱
+b'visuals_preview_item_delay_tooltip'	显示动作延迟
+b'visuals_preview_item_slowed_tooltip'	指示玩家被减速
+b'visuals_preview_item_orderpriority_tooltip'	显示排序优先级
+b'visuals_preview_item_text_tooltip'	通用文本显示选项
+b'visuals_preview_item_icon_tooltip'	图标显示选项
+b'visuals_preview_item_hitboxes_tooltip'	可视化玩家命中盒
+b'visuals_enemies_options_enabled_tooltip'	切换敌人 ESP 功能
+b'visuals_enemies_options_offscreenarrow_tooltip'	显示指向屏幕外敌人的箭头
+b'visuals_enemies_options_sounds_tooltip'	敌人声音的视觉指示
+b'visuals_enemies_model_player_tooltip'	修改敌人玩家模型的渲染方式
+b'visuals_enemies_model_playerbehindwalls_tooltip'	隔墙显示敌人玩家
+b'visuals_enemies_model_ragdolls_tooltip'	敌人布娃娃渲染选项
+b'visuals_enemies_model_onshot_tooltip'	射击敌人时的视觉效果
+b'visuals_enemies_model_history_tooltip'	显示敌人位置历史
+b'visuals_enemies_model_glow_tooltip'	敌人周围的发光效果
+b'visuals_teammate_options_enabled_tooltip'	切换队友 ESP 功能
+b'visuals_teammate_model_player_tooltip'	修改队友玩家模型的渲染方式
+b'visuals_teammate_model_playerbehindwalls_tooltip'	隔墙显示队友
+b'visuals_teammate_model_disablemodelrendering_tooltip'	完全隐藏队友模型
+b'visuals_teammate_model_glow_tooltip'	队友周围的发光效果
+b'visuals_world_view_viewoptions_tooltip'	镜头视角和透视选项
+b'visuals_world_view_viewmodeloptions_tooltip'	持枪模型渲染选项
+b'visuals_world_view_scopeoptions_tooltip'	开镜渲染和行为修改
+b'visuals_world_view_perspectiveoptions_tooltip'	第三人称和视角控制
+b'visuals_world_view_visualrecoil_tooltip'	视觉后坐力和屏幕抖动修改
+b'visuals_world_view_unlockspectating_tooltip'	增强观战能力
+b'visuals_world_worldesp_bomb_tooltip'	炸弹 ESP 功能
+b'visuals_world_worldesp_weapons_tooltip'	掉落武器 ESP 功能
+b'visuals_world_worldesp_hostages_tooltip'	人质 ESP 功能
+b'visuals_world_worldesp_grenades_tooltip'	投掷物和弹体 ESP 功能
+b'visuals_world_worldesp_grenadetrajectory_tooltip'	显示投掷物预测轨迹
+b'visuals_world_worldesp_grenadeproximitywarnings_tooltip'	附近危险投掷物的警告指示
+b'visuals_world_hud_inaccuracyoverlay_tooltip'	显示武器不精准度的视觉覆盖层
+b'visuals_world_hud_scoreboard_tooltip'	计分板增强和信息显示
+b'visuals_world_hud_crosshairs_tooltip'	准星修改和覆盖层
+b'visuals_world_hud_crosshairs_forcesnipercrosshair_tooltip'	未开镜时也在狙击枪上显示准星。
+b'visuals_world_miscellaneous_removals_tooltip'	从游戏中移除各种视觉元素
+b'visuals_world_miscellaneous_bullettracers_tooltip'	可视化子弹轨迹
+b'visuals_world_miscellaneous_bulletimpacts_tooltip'	标记子弹弹点位置
+b'visuals_world_miscellaneous_hitmarker_tooltip'	命中成功的视觉确认
+b'visuals_world_miscellaneous_windows_tooltip'	额外信息窗口
+b'visuals_world_miscellaneous_ambience_tooltip'	环境氛围修改
+b'tab_inventory'	库存
+b'tab_inventory_loadout_ct'	CT 装备栏
+b'tab_inventory_loadout_t'	T 装备栏
+b'group_inventory_current'	当前
+b'group_inventory_pistols'	手枪
+b'group_inventory_midtier'	中级武器
+b'group_inventory_rifles'	步枪
+b'group_inventory_other'	其他
+b'group_inventory_knives'	刀具
+b'group_inventory_gloves'	手套
+b'inventory_applytobothteams'	应用到双方阵营
+b'inventory_togglebigpreview'	切换大预览
+b'inventory_togglecameraangles'	切换镜头角度
+b'inventory_refreshcustommodels'	刷新自定义模型
+b'inventory_customization'	自定义
+b'inventory_bodyparts'	身体部位
+b'inventory_customization_radio_commands'	语音指令
+b'inventory_customization_radio_commands_default'	默认
+b'inventory_customization_material_variant'	材质变体
+b'inventory_customization_material_variant_default'	模型默认
+b'inventory_move_toggler'	移动开关
+b'inventory_move_toggler_charm'	挂件
+b'inventory_move_toggler_stickers'	印花
+b'inventory_inspect_link'	查看链接预览
+b'inventory_inspect_link_tooltip'	从剪贴板预览查看链接
+b'inventory_inspect_link_formats_tooltip'	支持的格式：\nsteam://run/730//+csgo_econ_action_preview%20HEX\n+csgo_econ_action_preview HEX\ncsgo_econ_action_preview HEX\nHEX、GGHEX 或 GHHEX
+b'inventory_inspect_apply_t'	应用到 T
+b'inventory_inspect_apply_ct'	应用到 CT
+b'inventory_inspect_error_invalid_clipboard'	剪贴板中没有有效的查看链接。
+b'inventory_inspect_error_url_decode'	无法对该查看链接进行 URL 解码。
+b'inventory_inspect_error_missing_payload'	该查看链接不包含物品数据。
+b'inventory_inspect_error_inventory_backed'	依赖库存的 S/M 查看链接不是自包含的，无法解析。
+b'inventory_inspect_error_invalid_length'	查看数据的长度无效。
+b'inventory_inspect_error_invalid_hex'	查看数据不是有效的大写十六进制数据。
+b'inventory_inspect_error_too_short'	查看数据过短。
+b'inventory_inspect_error_checksum'	查看数据的校验和无效。
+b'inventory_inspect_error_invalid_item_data'	查看数据不包含有效的物品信息。
+b'inventory_inspect_error_definition_unavailable'	换肤功能中没有该物品的定义信息。
+b'inventory_inspect_error_unsupported_type'	仅支持查看武器、刀具和手套。
+b'inventory_inspect_error_schema_unavailable'	游戏物品架构尚未初始化。
+b'inventory_inspect_error_definition_missing'	游戏架构中缺少该物品的定义信息。
+b'inventory_inspect_error_loadout_slot'	该物品没有可供预览的装备栏位。
+b'inventory_inspect_error_paintkit_unavailable'	换肤功能中没有该涂装。
+b'inventory_inspect_error_sticker_slots'	该物品的贴纸槽数量超出了换肤功能的支持范围。
+b'inventory_inspect_error_unusable_team'	该物品无法被任何一方阵营使用。
+b'inventory_skins_sort_rarity'	稀有度
+b'inventory_skins_sort_newest'	最新
+b'inventory_skins_sort_name'	名称
+b'inventory_skinoptions'	选项
+b'inventory_skinoptions_name'	名称
+b'inventory_skinoptions_stattrak'	StatTrak™
+b'inventory_skinoptions_stattrak_none'	无
+b'inventory_skinoptions_stattrak_static'	静态
+b'inventory_skinoptions_stattrak_increment'	递增
+b'inventory_skinoptions_stattrak_value'	数值
+b'inventory_skinoptions_animations'	动画
+b'inventory_skinoptions_inspect_animation'	查看动画
+b'inventory_skinoptions_deploy_animation'	拔枪动画
+b'inventory_skinoptions_idle_animation'	待机动画
+b'inventory_skinoptions_animation_default'	默认
+b'inventory_skinoptions_seed'	种子
+b'inventory_skinoptions_wear'	磨损
+b'inventory_skinoptions_wear_value'	数值
+b'inventory_skinoptions_colors'	颜色
+b'inventory_skinoptions_chams'	材质透视
+b'inventory_skinoptions_cloth_physics'	布料物理
+b'inventory_skinoptions_remove_sleeves'	移除袖子
+b'inventory_stickeroptions_wear'	磨损
+b'inventory_stickeroptions_template'	模板
+b'inventory_stickeroptions_variant'	变体
+b'inventory_stickeroptions_resetposition'	重置位置
+b'inventory_stickeroptions_resetrotation'	重置旋转
+b'inventory_stickeroptions_slot'	槽位
+b'inventory_fromotherweapons'	来自其他武器
+b'inventory_defaultskin'	无皮肤
+b'inventory_loadout_pistols'	手枪
+b'inventory_loadout_midtier'	中级武器
+b'inventory_loadout_rifles'	步枪
+b'inventory_stickers_nontournament'	非赛事
+b'inventory_stickers_hidetournamentstickers'	隐藏赛事印花
+b'inventory_stickers_fromothercapsules'	来自其他胶囊
+b'inventory_keychains_randomizetemplate'	随机模板
+b'inventory_skin_weapon'	武器
+b'inventory_skin_path'	目录
+b'tab_miscellaneous'	杂项
+b'group_miscellaneous_features'	功能
+b'group_miscellaneous_movement'	移动
+b'miscellaneous_movement_bunnyhop'	连跳
+b'miscellaneous_movement_airstrafe'	空中加速
+b'miscellaneous_movement_airstrafe_modes_avoidcollisions'	避开碰撞
+b'miscellaneous_movement_airstrafe_modes_viewangles'	视角角度
+b'miscellaneous_movement_airstrafe_modes_movementkeys'	移动键
+b'miscellaneous_movement_airstrafe_modes_onlywhileholdingjump'	仅按住跳跃时
+b'miscellaneous_movement_airstrafe_modes_stoponshiftkey'	按 Shift 时停止
+b'miscellaneous_movement_airstrafe_modes_stoponkeyrelease'	松开按键时停止
+b'miscellaneous_movement_airstrafe_subticks'	子 Tick
+b'miscellaneous_movement_airstrafe_turnspeed'	转向速度
+b'miscellaneous_movement_airstrafe_cornersdistance'	拐角距离
+b'miscellaneous_movement_airstrafe_wallslide'	贴墙滑动
+b'miscellaneous_movement_slowwalk'	慢走
+b'miscellaneous_movement_slowwalk_speed'	速度
+b'miscellaneous_movement_fastladder'	快速爬梯
+b'miscellaneous_movement_edgejump'	边缘跳
+b'miscellaneous_movement_strafeassist'	侧移辅助
+b'miscellaneous_movement_standalonequickstop'	独立急停
+b'miscellaneous_movement_edgequickstop'	边缘急停
+b'miscellaneous_movement_jumpbug'	Jump Bug
+b'miscellaneous_movement_jumpbug_highjump'	高跳
+b'miscellaneous_movement_jumpbug_rampboost'	斜坡加速
+b'miscellaneous_movement_jumpbug_nofalldamage'	无坠落伤害
+b'miscellaneous_movement_jumpbug_nolandpenalty'	无落地惩罚
+b'miscellaneous_movement_bunnyhop_tooltip'	落地时自动跳跃，以保持动量和速度
+b'miscellaneous_movement_airstrafe_tooltip'	自动优化空中移动\n- 默认：完美自动同步（类似 TAS）\n- 安全模式：自然跟随你的鼠标方向\n\n警告：默认模式下的 sv_quantize_movement_input 会让观察者看到明显画面抖动
+b'miscellaneous_movement_airstrafe_modes_avoidcollisions_tooltip'	自动检测障碍物并调整同步方向
+b'miscellaneous_movement_airstrafe_modes_viewangles_tooltip'	按当前视角方向进行空中同步
+b'miscellaneous_movement_airstrafe_modes_movementkeys_tooltip'	根据相对于视角的 WASD 输入进行空中同步
+b'miscellaneous_movement_airstrafe_modes_onlywhileholdingjump_tooltip'	需要按住跳跃键才会激活
+b'miscellaneous_movement_airstrafe_modes_stoponshiftkey_tooltip'	按住 Shift 在空中急停
+b'miscellaneous_movement_airstrafe_modes_stoponkeyrelease_tooltip'	没有按下移动键时自动停止
+b'miscellaneous_movement_airstrafe_subticks_tooltip'	控制每条指令的子 Tick 数量\n- 0%：无子 Tick（标准同步）\n- 100%：最大子 Tick 数量
+b'miscellaneous_movement_airstrafe_turnspeed_tooltip'	优先速度提升而不是急转角\n- 0%：瞬间转向（不尝试加速）\n- 100%：转向时获取速度（旋转更慢）
+b'miscellaneous_movement_airstrafe_cornersdistance_tooltip'	接近拐角到多近时开始调整同步方向
+b'miscellaneous_movement_airstrafe_wallslide_tooltip'	沿墙滑动而不是避开的最大角度
+b'miscellaneous_movement_slowwalk_tooltip'	降低移动速度以获得更好精度。100% 是武器完美精度允许的最大速度。
+b'miscellaneous_movement_fastladder_tooltip'	通过自动组合移动输入键并操控视角，让你比正常速度更快爬梯
+b'miscellaneous_movement_edgejump_tooltip'	到达表面边缘时自动跳跃
+b'miscellaneous_movement_strafeassist_tooltip'	检测到相反输入时优先使用最后按下的方向键，无需手动松键即可瞬间改变方向
+b'miscellaneous_movement_standalonequickstop_tooltip'	松开移动键时通过反向同步快速停止移动
+b'miscellaneous_movement_edgequickstop_tooltip'	在边缘自动急停以防止掉落
+b'miscellaneous_movement_jumpbug_tooltip'	让你跳过落地判定以获得更高跳跃、无落地声、落地后更好的武器精度，并完全移除坠落伤害。这是 Source 引擎游戏中的知名漏洞，后来成为移动功能。
+b'miscellaneous_movement_jumpbug_highjump_tooltip'	允许你跳得更高，并通过空中同步获得更多速度。
+b'miscellaneous_movement_jumpbug_rampboost_tooltip'	允许你以高速在斜坡上滑行。
+b'miscellaneous_movement_jumpbug_nofalldamage_tooltip'	完全消除坠落伤害。
+b'miscellaneous_movement_jumpbug_nolandpenalty_tooltip'	提高落地后的武器精度。如果水平速度足够低，还会让落地静音。
+b'miscellaneous_features_quickswitch_tooltip'	快速切换武器以更快掏出
+b'miscellaneous_features_supertoss_tooltip'	动态调整投掷物出手角度以抵消移动速度，即使在横移时也能精确直线投掷
+b'miscellaneous_features_knifebot_tooltip'	可行时自动用刀攻击敌人
+b'miscellaneous_features_preventafkkick_tooltip'	防止因长时间无操作被服务器踢出
+b'miscellaneous_features_disableprofanityfilter_tooltip'	关闭聊天消息和玩家名称中的脏话过滤
+b'miscellaneous_features_revealenemychat_tooltip'	在社区服务器上显示敌方队伍聊天
+b'miscellaneous_features_unlockloadout_tooltip'	解锁装备栏中所有武器和装备的访问权限
+b'miscellaneous_features_autoacceptmatchmaking_tooltip'	匹配到游戏后自动接受
+b'miscellaneous_features_filterconsoleoutput_tooltip'	仅显示 Neverlose 的控制台输出，关闭后恢复原有频道设置
+b'miscellaneous_features_logevents_tooltip'	将各种游戏和客户端事件记录到控制台和通知区域
+b'miscellaneous_features_hitsound_tooltip'	用不同开枪类型命中敌人时播放自定义声音
+b'miscellaneous_features_automaticgrenaderelease_tooltip'	当投掷物能造成最佳伤害时自动丢出
+b'miscellaneous_features_automaticpurchase_tooltip'	回合开始时自动购买武器和装备
+b'miscellaneous_features_filterchatmessages_tooltip'	隐藏服务器/系统聊天消息和语音文字提示，语音通话、控制台输出和 HUD 提示不受影响
+b'miscellaneous_features_filterchatmessages'	过滤聊天消息
+b'miscellaneous_features_filterchatmessages_server'	服务器消息
+b'miscellaneous_features_filterchatmessages_radio'	语音文字消息
+b'miscellaneous_features_quickswitch'	快速切枪
+b'miscellaneous_features_supertoss'	超级投掷
+b'miscellaneous_features_knifebot'	自动刀
+b'miscellaneous_features_knifebot_method'	方式
+b'miscellaneous_features_knifebot_method_swing'	轻击
+b'miscellaneous_features_knifebot_method_stab'	重刺
+b'miscellaneous_features_preventafkkick'	反挂机踢出
+b'miscellaneous_features_disableprofanityfilter'	关闭脏话过滤
+b'miscellaneous_features_revealenemychat'	显示敌方聊天
+b'miscellaneous_features_unlockloadout'	解锁装备栏
+b'miscellaneous_features_autoacceptmatchmaking'	自动接受匹配
+b'miscellaneous_features_filterconsoleoutput'	过滤控制台输出
+b'miscellaneous_features_logevents'	记录事件
+b'miscellaneous_features_logevents_damagedealt'	造成伤害
+b'miscellaneous_features_logevents_damagereceived'	受到伤害
+b'miscellaneous_features_logevents_misseedshots'	空枪
+b'miscellaneous_features_logevents_purchases'	购买
+b'miscellaneous_features_logevents_votes'	投票
+b'miscellaneous_features_logevents_luaoutput'	控制台输出
+b'miscellaneous_features_hitsound'	命中音效
+b'miscellaneous_features_hitsound_sound'	声音
+b'miscellaneous_features_hitsound_volume'	音量
+b'miscellaneous_features_hitsound_refresh'	刷新
+b'miscellaneous_features_hitsound_openfolder'	打开文件夹
+b'miscellaneous_features_hitsound_headshot'	爆头
+b'miscellaneous_features_hitsound_bodyshot'	身体命中
+b'miscellaneous_features_hitsound_lethalshot'	致命一击
+b'miscellaneous_features_hitsound_damagereceived'	受到伤害
+b'miscellaneous_features_hitsound_missedaimbotshot'	自瞄空枪
+b'miscellaneous_features_hitsound_sound_default'	默认
+b'miscellaneous_features_hitsound_sound_switch'	切换
+b'miscellaneous_features_hitsound_sound_bodydamage'	身体伤害
+b'miscellaneous_features_hitsound_sound_bodybreak'	破甲
+b'miscellaneous_features_hitsound_sound_coinpickup'	拾取硬币
+b'miscellaneous_features_hitsound_sound_killcard'	击杀卡
+b'miscellaneous_features_hitsound_sound_woodplank'	木板
+b'miscellaneous_features_hitsound_sound_press'	按压
+b'miscellaneous_features_hitsound_sound_levelup'	升级
+b'miscellaneous_features_hitsound_sound_rankneutral'	段位中性
+b'miscellaneous_features_automaticgrenaderelease'	自动松开投掷物
+b'miscellaneous_features_automaticgrenaderelease_pinpulledonly'	仅拔保险时
+b'miscellaneous_features_automaticgrenaderelease_minimumdamage'	最低伤害
+b'miscellaneous_features_automaticgrenaderelease_mollydistancethreshold'	燃烧弹距离阈值
+b'miscellaneous_features_automaticpurchase'	自动购买
+b'miscellaneous_features_automaticpurchase_primary'	主武器
+b'miscellaneous_features_automaticpurchase_secondary'	副武器
+b'miscellaneous_features_automaticpurchase_items'	项目
+b'miscellaneous_features_automaticpurchase_primary_none'	无
+b'miscellaneous_features_automaticpurchase_primary_autosnipers'	连狙
+b'miscellaneous_features_automaticpurchase_primary_awp'	AWP
+b'miscellaneous_features_automaticpurchase_primary_ssg08'	SSG-08
+b'miscellaneous_features_automaticpurchase_secondary_none'	无
+b'miscellaneous_features_automaticpurchase_secondary_revolver'	R8 Revolver
+b'miscellaneous_features_automaticpurchase_secondary_deagle'	Desert Eagle
+b'miscellaneous_features_automaticpurchase_secondary_duals'	Dual Berettas
+b'miscellaneous_features_automaticpurchase_secondary_tec'	Five-Seven / Tec-9
+b'miscellaneous_features_automaticpurchase_secondary_p250'	P250
+b'miscellaneous_features_automaticpurchase_secondary_cz75'	CZ75-Auto
+b'miscellaneous_features_automaticpurchase_items_kevlar'	防弹衣
+b'miscellaneous_features_automaticpurchase_items_helmet'	头盔
+b'miscellaneous_features_automaticpurchase_items_defuser'	拆弹器
+b'miscellaneous_features_automaticpurchase_items_taser'	电击枪
+b'miscellaneous_features_automaticpurchase_items_he'	手雷
+b'miscellaneous_features_automaticpurchase_items_molotov'	燃烧弹
+b'miscellaneous_features_automaticpurchase_items_smoke'	烟雾弹
+b'miscellaneous_features_automaticpurchase_items_flashbang'	闪光弹
+b'miscellaneous_features_automaticpurchase_items_decoy'	诱饵弹
+b'window_watermark_items_latency'	延迟
+b'window_watermark_items_serveraddress'	服务器地址
+b'window_watermark_items_kd'	KD 比
+b'window_watermark_items_speed'	速度
+b'window_watermark_items_var'	Var
+b'window_watermark_items_loss'	丢包
+b'window_watermark_items_connectivityissues'	连接问题
+b'window_watermark_items_packetloss'	丢包率
+b'window_watermark_items_latepackets'	延迟数据包
+b'window_watermark_items_networkjitter'	网络抖动
+b'window_watermark_items_inputtiming'	输入时序
+b'window_watermark_items_predictionlead'	预测提前量
+b'window_watermark_items_networktraffic'	网络流量
+b'window_watermark_predictionunits'	预测单位
+b'window_watermark_predictionunits_ms'	毫秒
+b'window_watermark_predictionunits_ticks'	Tick
+b'window_watermark_predictionunits_both'	两者
+b'window_spectatorlist'	观察者
+b'indicator_slowdown'	减速
+b'indicator_hitchanceoverride'	命中率覆盖
+b'indicator_minimumdamageoverride'	最低伤害覆盖
+b'indicator_minimumdamageoverride_displayvalue'	显示数值
+b'indicator_jumpbug_showonlyonfail'	仅失败时显示
+b'indicator_doubletap_hideifrestricted'	受限制时隐藏
+b'indicator_hostagerescue_text'	人质 - {time_left}s
+b'indicator_bombdefusing_text'	拆弹中 - {time}
+b'indicator_bombdefusing_text_site'	{site} - 拆弹中 - {time}
+b'indicator_bomb_planted'	{site} - {time_left}
+b'indicator_bomb_planting'	{site} - 安装中
+b'indicator_bomb_defused'	{site} - 已拆除
+b'indicator_bomb_damage'	-{damage} HP
+b'logevents_damagedealt_gun'	命中^{target}^的^{hitgroup}^造成^{damage}^伤害（剩余 {health_left} HP）
+b'logevents_damagedealt_other'	使用^{weapon}^伤害^{target}^造成^{damage}^伤害（剩余 {health_left} HP）
+b'logevents_damagereceived_gun'	被^{attacker}^命中^{hitgroup}^受到^{damage}^伤害（剩余 {health_left} HP）
+b'logevents_damagereceived_other'	被^{attacker}^使用^{weapon}^造成^{damage}^伤害（剩余 {health_left} HP）
+b'logevents_damagereceived_taken'	受到^{damage}^伤害（剩余 {health_left} HP）
+b'logevents_hitgroup_generic'	通用
+b'logevents_hitgroup_head'	头部
+b'logevents_hitgroup_chest'	胸部
+b'logevents_hitgroup_stomach'	腹部
+b'logevents_hitgroup_leftarm'	左臂
+b'logevents_hitgroup_rightarm'	右臂
+b'logevents_hitgroup_leftleg'	左腿
+b'logevents_hitgroup_rightleg'	右腿
+b'logevents_hitgroup_neck'	颈部
+b'logevents_missedshots'	空枪原因：^{reason}^
+b'logevents_missedshots_additional'	空枪原因：^{reason}^（{additional}）
+b'logevents_mismatchedshot'	不匹配原因：{reason}（{additional}）
+b'logevents_missedshots_additional_hitgroup'	命中部位：{hitgroup}
+b'logevents_missedshots_additional_damage'	伤害：{damage}
+b'logevents_missedshots_additional_hitchance'	命中率：{hitchance}%
+b'logevents_missedshots_additional_predictionerror'	预测错误
+b'logevents_missedshots_additional_aimpunch'	后坐偏移
+b'logevents_missedshots_additional_forceshot'	强制开枪
+b'logevents_missedshots_additional_manualshot'	手动开枪
+b'logevents_missedshots_reason_death'	死亡
+b'logevents_missedshots_reason_playerdeath'	玩家死亡
+b'logevents_missedshots_reason_eventtimeout'	事件超时
+b'logevents_missedshots_reason_damagerejection'	伤害拒绝
+b'logevents_missedshots_reason_unregisteredshot'	未注册开枪
+b'logevents_missedshots_reason_predictionerror'	预测错误
+b'logevents_missedshots_reason_shootposmisprediction'	开火位置预测错误
+b'logevents_missedshots_reason_hitchancemisprediction'	命中率预测错误
+b'logevents_missedshots_reason_lagcompmisprediction'	延迟补偿预测错误
+b'logevents_missedshots_reason_lagcompfailure'	延迟补偿失败
+b'logevents_missedshots_reason_spread'	扩散
+b'logevents_missedshots_reason_occlusion'	遮挡
+b'logevents_missedshots_reason_unknown'	未知TVT
+b'logevents_missedshots_reason_extrapolation'	外推预测
+b'logevents_purchases'	{player} 已购买
+b'logevents_purchases_console'	{player} 已购买 {weapon}
+b'logevents_votes_you'	你
+b'logevents_votes_server'	服务器
+b'logevents_votes_yes'	是
+b'logevents_votes_no'	否
+b'logevents_votes_voted'	{player} 投票给 {option}
+b'logevents_votes_kick'	{player} 发起投票踢出 {victim}
+b'logevents_votes_changelevel'	{player} 发起投票将地图更换为^{map}^
+b'logevents_votes_surrender'	{player} 发起投票^投降^
+b'logevents_votes_pausematch'	{player} 发起投票^暂停比赛^
+b'logevents_votes_unpausematch'	{player} 发起投票^取消暂停^
+b'logevents_votes_loadbackup'	{player} 发起投票^加载备份^
+b'logevents_votes_readyformatch'	{player} 发起投票^准备比赛^
+b'logevents_votes_notreadyformatch'	{player} 发起投票^取消准备^
+b'logevents_votes_starttimeout'	{player} 发起投票^开始暂停^
+b'logevents_votes_result'	投票{result}
+b'logevents_votes_passed'	通过
+b'logevents_votes_notpassed'	未通过

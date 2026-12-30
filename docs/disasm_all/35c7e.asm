@@ -1,0 +1,10 @@
+; rva start 0x35c7e end 0x35ccd size 79
+180035c7e  movaps  xmm9, xmmword ptr [rsp + 0x530]
+180035c87  movaps  xmm10, xmmword ptr [rsp + 0x520]
+180035c90  movaps  xmm7, xmmword ptr [rsp + 0x550]
+180035c98  movaps  xmm6, xmmword ptr [rsp + 0x560]
+180035ca0  movaps  xmm11, xmmword ptr [rsp + 0x510]
+180035ca9  movaps  xmm12, xmmword ptr [rsp + 0x500]
+180035cb2  movaps  xmm13, xmmword ptr [rsp + 0x4f0]
+180035cbb  movaps  xmm14, xmmword ptr [rsp + 0x4e0]
+180035cc4  movaps  xmm15, xmmword ptr [rsp + 0x4d0]

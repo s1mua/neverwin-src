@@ -1,0 +1,1 @@
+(function () { var root = $.GetContextPanel(); while (root && root.GetParent && root.GetParent()) root = root.GetParent(); var vanity = root ? root.FindChildTraverse('JsMainmenu_Vanity') : null; if (vanity && vanity.SetPetActivity) vanity.SetPetActivity('

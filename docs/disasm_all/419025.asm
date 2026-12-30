@@ -1,0 +1,3 @@
+; rva start 0x419025 end 0x41902c size 7
+180419025  call    0x1803ee480
+18041902a  jmp     0x18041906e

@@ -1,0 +1,62 @@
+; rva start 0x35fbb3 end 0x35fcee size 315
+18035fbb3  mov     qword ptr [rsp + 0x70], rsi
+18035fbb8  lea     rcx, [rsp + 0x20]
+18035fbbd  mov     qword ptr [rsp + 0x78], rdi
+18035fbc2  call    0x18035c770
+18035fbc7  cmp     qword ptr [rax + 0x18], 7
+18035fbcc  jbe     0x18035fbd1
+18035fbce  mov     rax, qword ptr [rax]
+18035fbd1  mov     rcx, rax
+18035fbd4  call    0x1804e5bf0
+18035fbd9  lea     rcx, [rsp + 0x20]
+18035fbde  call    0x1800289e0
+18035fbe3  mov     rdi, qword ptr [rip + 0xda7cce] ; rva 0x11078b8
+18035fbea  mov     rsi, qword ptr [rip + 0xda7ccf] ; rva 0x11078c0
+18035fbf1  add     rdi, rbx
+18035fbf4  lea     rbx, [rdi + 0xd8]
+18035fbfb  cmp     rbx, rsi
+18035fbfe  je      0x18035fc90
+18035fc04  mov     rdx, rbx
+18035fc07  mov     rcx, rdi
+18035fc0a  call    0x18002ba60
+18035fc0f  lea     rdx, [rbx + 0x20]
+18035fc13  lea     rcx, [rdi + 0x20]
+18035fc17  call    0x18002ba60
+18035fc1c  lea     rdx, [rbx + 0x40]
+18035fc20  lea     rcx, [rdi + 0x40]
+18035fc24  call    0x18002ba60
+18035fc29  lea     rdx, [rbx + 0x60]
+18035fc2d  lea     rcx, [rdi + 0x60]
+18035fc31  call    0x18002ba60
+18035fc36  movzx   eax, byte ptr [rbx + 0x80]
+18035fc3d  lea     rdx, [rbx + 0x88]
+18035fc44  lea     rcx, [rdi + 0x88]
+18035fc4b  mov     byte ptr [rdi + 0x80], al
+18035fc51  call    0x180360510
+18035fc56  mov     rax, qword ptr [rbx + 0xc8]
+18035fc5d  mov     qword ptr [rdi + 0xc8], rax
+18035fc64  mov     rax, qword ptr [rbx + 0xd0]
+18035fc6b  add     rbx, 0xd8
+18035fc72  mov     qword ptr [rdi + 0xd0], rax
+18035fc79  add     rdi, 0xd8
+18035fc80  cmp     rbx, rsi
+18035fc83  jne     0x18035fc04
+18035fc89  mov     rsi, qword ptr [rip + 0xda7c30] ; rva 0x11078c0
+18035fc90  lea     rcx, [rsi - 0x38]
+18035fc94  call    0x1800132b0
+18035fc99  lea     rcx, [rsi - 0x48]
+18035fc9d  call    0x1802828d0
+18035fca2  lea     rcx, [rsi - 0x78]
+18035fca6  call    0x18000f890
+18035fcab  lea     rcx, [rsi - 0x98]
+18035fcb2  call    0x18000f890
+18035fcb7  lea     rcx, [rsi - 0xb8]
+18035fcbe  call    0x18000f890
+18035fcc3  lea     rcx, [rsi - 0xd8]
+18035fcca  call    0x18000f890
+18035fccf  sub     qword ptr [rip + 0xda7be6], 0xd8
+18035fcda  mov     eax, dword ptr [rip + 0xda7bd0] ; rva 0x11078b0
+18035fce0  mov     rdi, qword ptr [rsp + 0x78]
+18035fce5  mov     rsi, qword ptr [rsp + 0x70]
+18035fcea  cmp     eax, ebp
+18035fcec  jne     0x18035fd01

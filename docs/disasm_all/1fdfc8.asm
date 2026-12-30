@@ -1,0 +1,233 @@
+; rva start 0x1fdfc8 end 0x1fe4fd size 1333
+1801fdfc8  mov     rax, qword ptr [rbp + 0x2b0]
+1801fdfcf  mov     qword ptr [rsi + 0x2b0], rax
+1801fdfd6  mov     eax, dword ptr [rbp + 0x2b8]
+1801fdfdc  mov     dword ptr [rsi + 0x2b8], eax
+1801fdfe2  mov     eax, dword ptr [rbp + 0x2bc]
+1801fdfe8  mov     dword ptr [rsi + 0x2bc], eax
+1801fdfee  mov     eax, dword ptr [rbp + 0x2c0]
+1801fdff4  mov     dword ptr [rsi + 0x2c0], eax
+1801fdffa  mov     eax, dword ptr [rbp + 0x2c4]
+1801fe000  mov     dword ptr [rsi + 0x2c4], eax
+1801fe006  movzx   eax, byte ptr [rbp + 0x2c8]
+1801fe00d  mov     byte ptr [rsi + 0x2c8], al
+1801fe013  movzx   eax, byte ptr [rbp + 0x2c9]
+1801fe01a  mov     byte ptr [rsi + 0x2c9], al
+1801fe020  movzx   eax, byte ptr [rbp + 0x2ca]
+1801fe027  mov     byte ptr [rsi + 0x2ca], al
+1801fe02d  movzx   eax, byte ptr [rbp + 0x2cb]
+1801fe034  mov     byte ptr [rsi + 0x2cb], al
+1801fe03a  movzx   eax, byte ptr [rbp + 0x2cc]
+1801fe041  mov     byte ptr [rsi + 0x2cc], al
+1801fe047  movzx   eax, byte ptr [rbp + 0x2cd]
+1801fe04e  mov     byte ptr [rsi + 0x2cd], al
+1801fe054  mov     eax, dword ptr [rbp + 0x2d0]
+1801fe05a  mov     dword ptr [rsi + 0x2d0], eax
+1801fe060  mov     eax, dword ptr [rbp + 0x2d4]
+1801fe066  mov     dword ptr [rsi + 0x2d4], eax
+1801fe06c  mov     eax, dword ptr [rbp + 0x2d8]
+1801fe072  mov     dword ptr [rsi + 0x2d8], eax
+1801fe078  mov     eax, dword ptr [rbp + 0x2dc]
+1801fe07e  mov     dword ptr [rsi + 0x2dc], eax
+1801fe084  mov     eax, dword ptr [rbp + 0x2e0]
+1801fe08a  mov     dword ptr [rsi + 0x2e0], eax
+1801fe090  mov     eax, dword ptr [rbp + 0x2e4]
+1801fe096  mov     dword ptr [rsi + 0x2e4], eax
+1801fe09c  mov     eax, dword ptr [rbp + 0x2e8]
+1801fe0a2  mov     dword ptr [rsi + 0x2e8], eax
+1801fe0a8  mov     eax, dword ptr [rbp + 0x2ec]
+1801fe0ae  mov     dword ptr [rsi + 0x2ec], eax
+1801fe0b4  mov     eax, dword ptr [rbp + 0x2f0]
+1801fe0ba  mov     dword ptr [rsi + 0x2f0], eax
+1801fe0c0  mov     eax, dword ptr [rbp + 0x2f4]
+1801fe0c6  mov     dword ptr [rsi + 0x2f4], eax
+1801fe0cc  mov     eax, dword ptr [rbp + 0x2f8]
+1801fe0d2  mov     dword ptr [rsi + 0x2f8], eax
+1801fe0d8  mov     eax, dword ptr [rbp + 0x2fc]
+1801fe0de  mov     dword ptr [rsi + 0x2fc], eax
+1801fe0e4  mov     eax, dword ptr [rbp + 0x300]
+1801fe0ea  mov     dword ptr [rsi + 0x300], eax
+1801fe0f0  mov     eax, dword ptr [rbp + 0x304]
+1801fe0f6  mov     dword ptr [rsi + 0x304], eax
+1801fe0fc  mov     eax, dword ptr [rbp + 0x308]
+1801fe102  mov     dword ptr [rsi + 0x308], eax
+1801fe108  mov     eax, dword ptr [rbp + 0x30c]
+1801fe10e  mov     dword ptr [rsi + 0x30c], eax
+1801fe114  mov     eax, dword ptr [rbp + 0x310]
+1801fe11a  mov     dword ptr [rsi + 0x310], eax
+1801fe120  mov     eax, dword ptr [rbp + 0x314]
+1801fe126  mov     dword ptr [rsi + 0x314], eax
+1801fe12c  mov     eax, dword ptr [rbp + 0x318]
+1801fe132  mov     dword ptr [rsi + 0x318], eax
+1801fe138  mov     eax, dword ptr [rbp + 0x31c]
+1801fe13e  mov     dword ptr [rsi + 0x31c], eax
+1801fe144  mov     eax, dword ptr [rbp + 0x320]
+1801fe14a  mov     dword ptr [rsi + 0x320], eax
+1801fe150  mov     eax, dword ptr [rbp + 0x324]
+1801fe156  mov     dword ptr [rsi + 0x324], eax
+1801fe15c  mov     eax, dword ptr [rbp + 0x328]
+1801fe162  mov     dword ptr [rsi + 0x328], eax
+1801fe168  mov     eax, dword ptr [rbp + 0x32c]
+1801fe16e  mov     dword ptr [rsi + 0x32c], eax
+1801fe174  mov     eax, dword ptr [rbp + 0x330]
+1801fe17a  mov     dword ptr [rsi + 0x330], eax
+1801fe180  mov     eax, dword ptr [rbp + 0x334]
+1801fe186  mov     dword ptr [rsi + 0x334], eax
+1801fe18c  mov     eax, dword ptr [rbp + 0x338]
+1801fe192  mov     dword ptr [rsi + 0x338], eax
+1801fe198  mov     eax, dword ptr [rbp + 0x33c]
+1801fe19e  mov     dword ptr [rsi + 0x33c], eax
+1801fe1a4  mov     eax, dword ptr [rbp + 0x340]
+1801fe1aa  mov     dword ptr [rsi + 0x340], eax
+1801fe1b0  mov     eax, dword ptr [rbp + 0x344]
+1801fe1b6  mov     dword ptr [rsi + 0x344], eax
+1801fe1bc  lea     rcx, [rbp + 0x398]
+1801fe1c3  movzx   eax, byte ptr [rbp + 0x348]
+1801fe1ca  mov     edx, 5
+1801fe1cf  mov     byte ptr [rsi + 0x348], al
+1801fe1d5  movzx   eax, byte ptr [rbp + 0x349]
+1801fe1dc  mov     byte ptr [rsi + 0x349], al
+1801fe1e2  mov     eax, dword ptr [rbp + 0x34c]
+1801fe1e8  mov     dword ptr [rsi + 0x34c], eax
+1801fe1ee  mov     eax, dword ptr [rbp + 0x350]
+1801fe1f4  mov     dword ptr [rsi + 0x350], eax
+1801fe1fa  mov     eax, dword ptr [rbp + 0x354]
+1801fe200  mov     dword ptr [rsi + 0x354], eax
+1801fe206  mov     eax, dword ptr [rbp + 0x358]
+1801fe20c  mov     dword ptr [rsi + 0x358], eax
+1801fe212  mov     eax, dword ptr [rbp + 0x35c]
+1801fe218  mov     dword ptr [rsi + 0x35c], eax
+1801fe21e  mov     eax, dword ptr [rbp + 0x360]
+1801fe224  mov     dword ptr [rsi + 0x360], eax
+1801fe22a  mov     eax, dword ptr [rbp + 0x364]
+1801fe230  mov     dword ptr [rsi + 0x364], eax
+1801fe236  mov     eax, dword ptr [rbp + 0x368]
+1801fe23c  mov     dword ptr [rsi + 0x368], eax
+1801fe242  mov     eax, dword ptr [rbp + 0x36c]
+1801fe248  mov     dword ptr [rsi + 0x36c], eax
+1801fe24e  mov     eax, dword ptr [rbp + 0x370]
+1801fe254  mov     dword ptr [rsi + 0x370], eax
+1801fe25a  mov     eax, dword ptr [rbp + 0x374]
+1801fe260  mov     dword ptr [rsi + 0x374], eax
+1801fe266  mov     eax, dword ptr [rbp + 0x378]
+1801fe26c  mov     dword ptr [rsi + 0x378], eax
+1801fe272  movzx   eax, byte ptr [rbp + 0x37c]
+1801fe279  mov     byte ptr [rsi + 0x37c], al
+1801fe27f  movzx   eax, byte ptr [rbp + 0x37d]
+1801fe286  mov     byte ptr [rsi + 0x37d], al
+1801fe28c  movzx   eax, byte ptr [rbp + 0x37e]
+1801fe293  mov     byte ptr [rsi + 0x37e], al
+1801fe299  movzx   eax, byte ptr [rbp + 0x37f]
+1801fe2a0  mov     byte ptr [rsi + 0x37f], al
+1801fe2a6  movzx   eax, byte ptr [rbp + 0x380]
+1801fe2ad  mov     byte ptr [rsi + 0x380], al
+1801fe2b3  movzx   eax, byte ptr [rbp + 0x381]
+1801fe2ba  mov     byte ptr [rsi + 0x381], al
+1801fe2c0  movzx   eax, byte ptr [rbp + 0x382]
+1801fe2c7  mov     byte ptr [rsi + 0x382], al
+1801fe2cd  movzx   eax, byte ptr [rbp + 0x383]
+1801fe2d4  mov     byte ptr [rsi + 0x383], al
+1801fe2da  movzx   eax, byte ptr [rbp + 0x384]
+1801fe2e1  mov     byte ptr [rsi + 0x384], al
+1801fe2e7  mov     eax, dword ptr [rbp + 0x388]
+1801fe2ed  mov     dword ptr [rsi + 0x388], eax
+1801fe2f3  mov     eax, dword ptr [rbp + 0x38c]
+1801fe2f9  mov     dword ptr [rsi + 0x38c], eax
+1801fe2ff  mov     eax, dword ptr [rbp + 0x390]
+1801fe305  mov     dword ptr [rsi + 0x390], eax
+1801fe30b  mov     eax, dword ptr [rbp + 0x394]
+1801fe311  mov     dword ptr [rsi + 0x394], eax
+1801fe317  lea     rax, [rsi + 0x398]
+1801fe31e  nop     
+1801fe320  lea     rax, [rax + 0x80]
+1801fe327  movups  xmm0, xmmword ptr [rcx]
+1801fe32a  lea     rcx, [rcx + 0x80]
+1801fe331  movups  xmmword ptr [rax - 0x80], xmm0
+1801fe335  movups  xmm1, xmmword ptr [rcx - 0x70]
+1801fe339  movups  xmmword ptr [rax - 0x70], xmm1
+1801fe33d  movups  xmm0, xmmword ptr [rcx - 0x60]
+1801fe341  movups  xmmword ptr [rax - 0x60], xmm0
+1801fe345  movups  xmm1, xmmword ptr [rcx - 0x50]
+1801fe349  movups  xmmword ptr [rax - 0x50], xmm1
+1801fe34d  movups  xmm0, xmmword ptr [rcx - 0x40]
+1801fe351  movups  xmmword ptr [rax - 0x40], xmm0
+1801fe355  movups  xmm1, xmmword ptr [rcx - 0x30]
+1801fe359  movups  xmmword ptr [rax - 0x30], xmm1
+1801fe35d  movups  xmm0, xmmword ptr [rcx - 0x20]
+1801fe361  movups  xmmword ptr [rax - 0x20], xmm0
+1801fe365  movups  xmm1, xmmword ptr [rcx - 0x10]
+1801fe369  movups  xmmword ptr [rax - 0x10], xmm1
+1801fe36d  sub     rdx, 1
+1801fe371  jne     0x1801fe320
+1801fe373  mov     eax, dword ptr [rbp + 0x618]
+1801fe379  lea     rcx, [rbp + 0x62c]
+1801fe380  mov     dword ptr [rsi + 0x618], eax
+1801fe386  mov     edx, 2
+1801fe38b  mov     eax, dword ptr [rbp + 0x61c]
+1801fe391  mov     dword ptr [rsi + 0x61c], eax
+1801fe397  mov     eax, dword ptr [rbp + 0x620]
+1801fe39d  mov     dword ptr [rsi + 0x620], eax
+1801fe3a3  mov     eax, dword ptr [rbp + 0x624]
+1801fe3a9  mov     dword ptr [rsi + 0x624], eax
+1801fe3af  mov     eax, dword ptr [rbp + 0x628]
+1801fe3b5  mov     dword ptr [rsi + 0x628], eax
+1801fe3bb  lea     rax, [rsi + 0x62c]
+1801fe3c2  lea     rax, [rax + 0x80]
+1801fe3c9  movups  xmm0, xmmword ptr [rcx]
+1801fe3cc  lea     rcx, [rcx + 0x80]
+1801fe3d3  movups  xmmword ptr [rax - 0x80], xmm0
+1801fe3d7  movups  xmm1, xmmword ptr [rcx - 0x70]
+1801fe3db  movups  xmmword ptr [rax - 0x70], xmm1
+1801fe3df  movups  xmm0, xmmword ptr [rcx - 0x60]
+1801fe3e3  movups  xmmword ptr [rax - 0x60], xmm0
+1801fe3e7  movups  xmm1, xmmword ptr [rcx - 0x50]
+1801fe3eb  movups  xmmword ptr [rax - 0x50], xmm1
+1801fe3ef  movups  xmm0, xmmword ptr [rcx - 0x40]
+1801fe3f3  movups  xmmword ptr [rax - 0x40], xmm0
+1801fe3f7  movups  xmm1, xmmword ptr [rcx - 0x30]
+1801fe3fb  movups  xmmword ptr [rax - 0x30], xmm1
+1801fe3ff  movups  xmm0, xmmword ptr [rcx - 0x20]
+1801fe403  movups  xmmword ptr [rax - 0x20], xmm0
+1801fe407  movups  xmm1, xmmword ptr [rcx - 0x10]
+1801fe40b  movups  xmmword ptr [rax - 0x10], xmm1
+1801fe40f  sub     rdx, 1
+1801fe413  jne     0x1801fe3c2
+1801fe415  mov     eax, dword ptr [rbp + 0x72c]
+1801fe41b  mov     dword ptr [rsi + 0x72c], eax
+1801fe421  mov     eax, dword ptr [rbp + 0x730]
+1801fe427  mov     dword ptr [rsi + 0x730], eax
+1801fe42d  mov     eax, dword ptr [rbp + 0x734]
+1801fe433  mov     dword ptr [rsi + 0x734], eax
+1801fe439  mov     eax, dword ptr [rbp + 0x738]
+1801fe43f  mov     dword ptr [rsi + 0x738], eax
+1801fe445  mov     eax, dword ptr [rbp + 0x73c]
+1801fe44b  mov     dword ptr [rsi + 0x73c], eax
+1801fe451  mov     eax, dword ptr [rbp + 0x740]
+1801fe457  mov     dword ptr [rsi + 0x740], eax
+1801fe45d  movzx   eax, byte ptr [rbp + 0x744]
+1801fe464  mov     byte ptr [rsi + 0x744], al
+1801fe46a  mov     eax, dword ptr [rbp + 0x748]
+1801fe470  mov     dword ptr [rsi + 0x748], eax
+1801fe476  movzx   eax, byte ptr [rbp + 0x74c]
+1801fe47d  mov     byte ptr [rsi + 0x74c], al
+1801fe483  mov     eax, dword ptr [rbp + 0x750]
+1801fe489  mov     dword ptr [rsi + 0x750], eax
+1801fe48f  mov     rax, rsi
+1801fe492  movups  xmm0, xmmword ptr [rbp + 0x758]
+1801fe499  movups  xmmword ptr [rsi + 0x758], xmm0
+1801fe4a0  movups  xmm1, xmmword ptr [rbp + 0x768]
+1801fe4a7  movups  xmmword ptr [rsi + 0x768], xmm1
+1801fe4ae  movups  xmm0, xmmword ptr [rbp + 0x778]
+1801fe4b5  movups  xmmword ptr [rsi + 0x778], xmm0
+1801fe4bc  movups  xmm1, xmmword ptr [rbp + 0x788]
+1801fe4c3  movups  xmmword ptr [rsi + 0x788], xmm1
+1801fe4ca  movups  xmm0, xmmword ptr [rbp + 0x798]
+1801fe4d1  movups  xmmword ptr [rsi + 0x798], xmm0
+1801fe4d8  movups  xmm1, xmmword ptr [rbp + 0x7a8]
+1801fe4df  movups  xmmword ptr [rsi + 0x7a8], xmm1
+1801fe4e6  movsd   xmm0, qword ptr [rbp + 0x7b8]
+1801fe4ee  movsd   qword ptr [rsi + 0x7b8], xmm0
+1801fe4f6  add     rsp, 0x28
+1801fe4fa  pop     rsi
+1801fe4fb  pop     rbp
+1801fe4fc  ret     

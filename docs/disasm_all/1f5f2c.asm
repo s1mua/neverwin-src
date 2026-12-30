@@ -1,0 +1,10 @@
+; rva start 0x1f5f2c end 0x1f5f77 size 75
+1801f5f2c  movaps  xmm11, xmmword ptr [rsp + 0xb0]
+1801f5f35  movaps  xmm10, xmmword ptr [rsp + 0xc0]
+1801f5f3e  movaps  xmm9, xmmword ptr [rsp + 0xd0]
+1801f5f47  movaps  xmm8, xmmword ptr [rsp + 0xe0]
+1801f5f50  movaps  xmm7, xmmword ptr [rsp + 0xf0]
+1801f5f58  movaps  xmm6, xmmword ptr [rsp + 0x100]
+1801f5f60  mov     r14, qword ptr [rsp + 0x138]
+1801f5f68  movaps  xmm13, xmmword ptr [rsp + 0x90]
+1801f5f71  movaps  xmm15, xmmword ptr [rsp + 0x70]

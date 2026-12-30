@@ -1,0 +1,13 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d}
+format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+    shader = "tools_wireframe.vfx"
+    F_WIREFRAME = 1
+    F_NO_CULLING = 1
+    F_TRANSLUCENT = 1
+%s    g_vOverrideColor = [%.4f, %.4f, %.4f, 1.0]
+    g_OverrideColorFactor = 1.0
+    g_bIgnoreTintAlpha = 0
+    g_LineThickness = 1.0
+    g_DepthBiasAmount = 0.005
+}

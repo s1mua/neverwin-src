@@ -1,0 +1,8 @@
+; rva start 0x484960 end 0x484975 size 21 fragments 1
+180484960  sub     rsp, 0x28
+180484964  cmp     edx, 2
+180484967  jne     0x18048496f
+180484969  call    0x1804846a0
+18048496e  int3    
+18048496f  call    0x180484920
+180484974  int3    

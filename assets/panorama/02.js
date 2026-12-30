@@ -1,0 +1,1 @@
+(function () { try { var root = $.GetContextPanel(); while (root && root.GetParent && root.GetParent()) root = root.GetParent(); var mark = root ? root.FindChildTraverse('wlMatchFound') : null; if (mark) mark.DeleteAsync(0);} catch (e) {} })();

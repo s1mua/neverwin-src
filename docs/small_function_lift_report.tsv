@@ -1,0 +1,49 @@
+rva	level	body
+0x232800	skipped:import iat stub	lea     rcx, [rip + 0xac6789] ; rva 0xcf8f90 jmp     qword ptr [rip + 0x338982] ; rva 0x56b190
+0x2c12a0	skipped:rsp memory	mov     dword ptr [rsp + 0x30], 0 jmp     0x18033e3a0
+0x386300	skipped:rip without rva	mov     eax, 1 xchg    byte ptr [rip + 0x94adfe], al ret
+0x42d720	skipped:sse movaps	movaps  xmm0, xmm1 jmp     0x1804749e0
+0x499330	skipped:sse movsd	movsd   xmm2, qword ptr [rdx] mov     edx, 0xf000035 jmp     0x1804b8ff0
+0x4a97d0	skipped:import iat stub	lea     rcx, [rip + 0x7f5449] ; rva 0xc9ec20 jmp     qword ptr [rip + 0xc1c3a] ; rva 0x56b418
+0x4e6100	skipped:import iat stub	jmp     qword ptr [rip + 0x854f9] ; rva 0x56b600
+0x4e9ed0	skipped:rsp memory	movzx   eax, word ptr [rsp + 0x28] mov     word ptr [rsp + 0x28], ax jmp     0x1804e8e10
+0x4eb610	skipped:import iat stub	jmp     qword ptr [rip + 0x7fb51] ; rva 0x56b168
+0x4ec690	skipped:import iat stub	jmp     qword ptr [rip + 0x7ee41] ; rva 0x56b4d8
+0x4ec6a0	skipped:import iat stub	jmp     qword ptr [rip + 0x7ee41] ; rva 0x56b4e8
+0x4ec6d0	skipped:import iat stub	jmp     qword ptr [rip + 0x7ee09] ; rva 0x56b4e0
+0x4ec6e0	skipped:import iat stub	jmp     qword ptr [rip + 0x7ede1] ; rva 0x56b4c8
+0x4ec6f0	skipped:import iat stub	jmp     qword ptr [rip + 0x7ed29] ; rva 0x56b420
+0x4ec700	skipped:import iat stub	xor     r8d, r8d mov     edx, 0xfa0 jmp     qword ptr [rip + 0x7edb1] ; rva 0x56b4c0
+0x4ec710	skipped:import iat stub	jmp     qword ptr [rip + 0x7ecf9] ; rva 0x56b410
+0x4ec720	skipped:import iat stub	jmp     qword ptr [rip + 0x7ecf1] ; rva 0x56b418
+0x4edbc0	skipped:rip without rva	mov     dword ptr [rip + 0x7b189a], 0 ret
+0x4edd10	skipped:import iat stub	lea     rcx, [rip + 0x7b1759] ; rva 0xc9f470 jmp     qword ptr [rip + 0x7d762] ; rva 0x56b480
+0x4f1c50	skipped:rsp memory	movzx   eax, byte ptr [rsp + 0x40] mov     byte ptr [rsp + 0x40], al jmp     0x1804f17c0
+0x5110a4	skipped:import iat stub	add     rcx, 0x30 jmp     qword ptr [rip + 0x5a361] ; rva 0x56b410
+0x5110b0	skipped:import iat stub	add     rcx, 0x30 jmp     qword ptr [rip + 0x5a35d] ; rva 0x56b418
+0x51c3a8	skipped:rip without rva	mov     qword ptr [rip + 0x7831b9], rcx ret
+0x5207dc	skipped:import iat stub	lea     rcx, [rip + 0x77ee3d] ; rva 0xc9f620 jmp     qword ptr [rip + 0x4ac2e] ; rva 0x56b418
+0x520b50	skipped:rip without rva	mov     eax, 1 xchg    dword ptr [rip + 0x77ec81], eax ret
+0x523cf0	skipped:rip without rva	mov     qword ptr [rip + 0x77bae9], rcx ret
+0x526ea0	skipped:sse addsd	addsd   xmm0, xmm1 ret
+0x5275e4	skipped:rip without rva	mov     qword ptr [rip + 0x77835d], rcx ret
+0x52c7f0	skipped:import iat stub	jmp     qword ptr [rip + 0x3ec41] ; rva 0x56b438
+0x52c7f8	skipped:import iat stub	jmp     qword ptr [rip + 0x3e951] ; rva 0x56b150
+0x52c800	skipped:import iat stub	jmp     qword ptr [rip + 0x3e959] ; rva 0x56b160
+0x52c814	skipped:import iat stub	jmp     qword ptr [rip + 0x3e93d] ; rva 0x56b158
+0x52caa0	skipped:import iat stub	jmp     qword ptr [rip + 0x3ea19] ; rva 0x56b4c0
+0x52f070	skipped:sse mxcsr	stmxcsr dword ptr [rsp + 8] mov     eax, dword ptr [rsp + 8] ret
+0x52f080	skipped:rsp memory	mov     dword ptr [rsp + 0x10], ecx ldmxcsr dword ptr [rsp + 0x10] ret
+0x52fdd0	skipped:sse movd	bts     ecx, 0x16 movd    xmm0, ecx ret
+0x532160	skipped:sse roundsd	roundsd xmm0, xmm0, 9 ret
+0x532170	skipped:sse roundss	roundss xmm0, xmm0, 9 ret
+0x532180	skipped:sse roundsd	roundsd xmm0, xmm0, 0xa ret
+0x532190	skipped:sse roundss	roundss xmm0, xmm0, 0xa ret
+0x5321a0	skipped:sse roundss	roundss xmm0, xmm0, 0xb ret
+0x5321b0	skipped:sse roundss	roundss xmm0, xmm0, 0xc ret
+0x539c50	skipped:rip without rva	and     qword ptr [rip + 0x766370], 0 mov     al, 1 ret
+0x539d60	skipped:rip without rva	mov     qword ptr [rip + 0x766269], rcx ret
+0x53b8ec	skipped:import iat stub	jmp     qword ptr [rip + 0x2fbad] ; rva 0x56b4a0
+0x53bea0	skipped:sse vmovd	bts     ecx, 0x16 vmovd   xmm0, ecx ret
+0x540110	skipped:import iat stub	jmp     qword ptr [rip + 0x2b73a] ; rva 0x56b850
+0x540130	skipped:import iat stub	jmp     qword ptr [rip + 0x2b71a] ; rva 0x56b850

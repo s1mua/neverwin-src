@@ -1,0 +1,6 @@
+[1/4] building LuaJIT (static, x86_64-windows-gnu)
+[2/4] compiling MinHook
+[3/4] compiling ImGui + game sources
+[4/4] linking neverwin.dll
+built: /home/user/Doubao/chats/38462247547515138/neverwin-src/build/neverwin.dll
+-rwxr-xr-x 1 user user 2957824 Dec 29 00:17 /home/user/Doubao/chats/38462247547515138/neverwin-src/build/neverwin.dll

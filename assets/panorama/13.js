@@ -1,0 +1,1 @@
+(function () { try { var root = $.GetContextPanel(); while (root && root.GetParent && root.GetParent()) root = root.GetParent(); if (!root) return;

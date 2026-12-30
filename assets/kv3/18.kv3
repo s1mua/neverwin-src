@@ -1,0 +1,19 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d}
+format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+    shader = "csgo_effects.vfx"
+    F_ADDITIVE_BLEND = 1
+    F_BLEND_MODE = 1
+    F_TRANSLUCENT = 1
+    g_vColorTint = [1.0, 1.0, 1.0, 1.0]
+    g_vTexCoordScrollSpeed = [0.1, 0.1]
+    g_flFresnelExponent = 1.5
+    g_flFresnelFalloff = 10.0
+    g_flFresnelMax = 0.0
+    g_flFresnelMin = 1.0
+    g_flColorBoost = 20.0
+    g_tMetalness = resource:"materials/default/default_rough_tga_8aa56190.vtex"
+    g_tColor = resource:"materials/dev/primary_white_color_tga_21186c76.vtex"
+    g_tAmbientOcclusion = resource:"materials/default/default_ao_tga_79a2e0d0.vtex"
+    g_tNormal = resource:"materials/default/default_normal_tga_1b833b2a.vtex"
+}

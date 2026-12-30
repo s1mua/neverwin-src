@@ -1,0 +1,93 @@
+; rva start 0x43b470 end 0x43b617 size 423 fragments 1 leaf
+18043b470  mov     eax, dword ptr [rdx]
+18043b472  mov     r8, rdx
+18043b475  mov     dword ptr [rcx], eax
+18043b477  mov     r9, rcx
+18043b47a  mov     eax, dword ptr [rdx + 4]
+18043b47d  xor     r10d, r10d
+18043b480  mov     dword ptr [rcx + 4], eax
+18043b483  mov     eax, dword ptr [rdx + 8]
+18043b486  mov     dword ptr [rcx + 8], eax
+18043b489  movzx   eax, byte ptr [rdx + 0xc]
+18043b48d  mov     byte ptr [rcx + 0xc], al
+18043b490  movzx   eax, byte ptr [rdx + 0xd]
+18043b494  mov     byte ptr [rcx + 0xd], al
+18043b497  mov     eax, dword ptr [rdx + 0x10]
+18043b49a  mov     dword ptr [rcx + 0x10], eax
+18043b49d  movsd   xmm0, qword ptr [rdx + 0x14]
+18043b4a2  movsd   qword ptr [rcx + 0x14], xmm0
+18043b4a7  mov     eax, dword ptr [rdx + 0x1c]
+18043b4aa  mov     dword ptr [rcx + 0x1c], eax
+18043b4ad  movsd   xmm0, qword ptr [rdx + 0x20]
+18043b4b2  movsd   qword ptr [rcx + 0x20], xmm0
+18043b4b7  mov     eax, dword ptr [rdx + 0x28]
+18043b4ba  mov     dword ptr [rcx + 0x28], eax
+18043b4bd  movsd   xmm0, qword ptr [rdx + 0x2c]
+18043b4c2  movsd   qword ptr [rcx + 0x2c], xmm0
+18043b4c7  mov     eax, dword ptr [rdx + 0x34]
+18043b4ca  mov     dword ptr [rcx + 0x34], eax
+18043b4cd  movsd   xmm0, qword ptr [rdx + 0x38]
+18043b4d2  movsd   qword ptr [rcx + 0x38], xmm0
+18043b4d7  mov     eax, dword ptr [rdx + 0x40]
+18043b4da  mov     dword ptr [rcx + 0x40], eax
+18043b4dd  movsd   xmm0, qword ptr [rdx + 0x44]
+18043b4e2  movsd   qword ptr [rcx + 0x44], xmm0
+18043b4e7  mov     eax, dword ptr [rdx + 0x4c]
+18043b4ea  mov     dword ptr [rcx + 0x4c], eax
+18043b4ed  mov     eax, dword ptr [rdx + 0x50]
+18043b4f0  mov     dword ptr [rcx + 0x50], eax
+18043b4f3  mov     eax, dword ptr [rdx + 0x54]
+18043b4f6  mov     dword ptr [rcx + 0x54], eax
+18043b4f9  mov     eax, dword ptr [rdx + 0x58]
+18043b4fc  mov     dword ptr [rcx + 0x58], eax
+18043b4ff  mov     eax, dword ptr [rdx + 0x5c]
+18043b502  mov     dword ptr [rcx + 0x5c], eax
+18043b505  mov     eax, dword ptr [rdx + 0x60]
+18043b508  mov     dword ptr [rcx + 0x60], eax
+18043b50b  mov     eax, dword ptr [rdx + 0x64]
+18043b50e  mov     dword ptr [rcx + 0x64], eax
+18043b511  mov     eax, dword ptr [rdx + 0x68]
+18043b514  mov     dword ptr [rcx + 0x68], eax
+18043b517  mov     eax, dword ptr [rdx + 0x6c]
+18043b51a  mov     dword ptr [rcx + 0x6c], eax
+18043b51d  mov     eax, dword ptr [rdx + 0x70]
+18043b520  mov     dword ptr [rcx + 0x70], eax
+18043b523  mov     eax, dword ptr [rdx + 0x74]
+18043b526  mov     dword ptr [rcx + 0x74], eax
+18043b529  mov     eax, dword ptr [rdx + 0x78]
+18043b52c  mov     dword ptr [rcx + 0x78], eax
+18043b52f  movzx   eax, byte ptr [rdx + 0x7c]
+18043b533  mov     byte ptr [rcx + 0x7c], al
+18043b536  mov     rdx, qword ptr [rdx + 0x90]
+18043b53d  mov     rcx, qword ptr [r8 + 0x88]
+18043b544  mov     rax, qword ptr [r8 + 0x80]
+18043b54b  mov     qword ptr [r8 + 0x90], r10
+18043b552  mov     qword ptr [r8 + 0x88], r10
+18043b559  mov     qword ptr [r8 + 0x80], r10
+18043b560  mov     qword ptr [r9 + 0x80], rax
+18043b567  mov     qword ptr [r9 + 0x88], rcx
+18043b56e  mov     qword ptr [r9 + 0x90], rdx
+18043b575  mov     rdx, qword ptr [r8 + 0xa8]
+18043b57c  mov     rcx, qword ptr [r8 + 0xa0]
+18043b583  mov     rax, qword ptr [r8 + 0x98]
+18043b58a  mov     qword ptr [r8 + 0xa8], r10
+18043b591  mov     qword ptr [r8 + 0xa0], r10
+18043b598  mov     qword ptr [r8 + 0x98], r10
+18043b59f  mov     qword ptr [r9 + 0x98], rax
+18043b5a6  mov     qword ptr [r9 + 0xa0], rcx
+18043b5ad  mov     qword ptr [r9 + 0xa8], rdx
+18043b5b4  movups  xmm0, xmmword ptr [r8 + 0xb0]
+18043b5bc  movups  xmmword ptr [r9 + 0xb0], xmm0
+18043b5c4  movups  xmm1, xmmword ptr [r8 + 0xc0]
+18043b5cc  movups  xmmword ptr [r9 + 0xc0], xmm1
+18043b5d4  mov     rax, qword ptr [r8 + 0xd0]
+18043b5db  mov     rdx, qword ptr [r8 + 0xe0]
+18043b5e2  mov     rcx, qword ptr [r8 + 0xd8]
+18043b5e9  mov     qword ptr [r8 + 0xe0], r10
+18043b5f0  mov     qword ptr [r8 + 0xd8], r10
+18043b5f7  mov     qword ptr [r8 + 0xd0], r10
+18043b5fe  mov     qword ptr [r9 + 0xd0], rax
+18043b605  mov     rax, r9
+18043b608  mov     qword ptr [r9 + 0xd8], rcx
+18043b60f  mov     qword ptr [r9 + 0xe0], rdx
+18043b616  ret     

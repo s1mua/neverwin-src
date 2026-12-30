@@ -1,0 +1,3 @@
+; rva start 0x55211c end 0x552128 size 12 fragments 1 leaf
+18055211c  lea     rcx, [rdx + 0x38]
+180552123  jmp     0x18000f4a0
